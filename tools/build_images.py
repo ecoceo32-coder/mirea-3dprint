@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 SRC = Path("work/_ref")
-OUT = Path("work/mirae-3dprint/assets/img")
+OUT = Path("work/mirea-3dprint/assets/img")
 OUT.mkdir(parents=True, exist_ok=True)
 
 MAP = {
