@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부산대 자작자동차 AutoLab, Form 3L·Fuse 1로 흡기 다기관 제작 | 설치사례 01</title>
+<meta name="description" content="부산대 자작자동차 동아리 AutoLab이 KSAE Formula A-Class 출전차의 흡기 다기관과 브레이크 부품을 Formlabs Form 3L·Fuse 1로 제작한 사례. CNC 비용과 교내 FDM의 한계를 어떻게 넘었는지 정리했습니다.">
+<meta name="keywords" content="자작자동차 3D프린터, 흡기 다기관 3D프린팅, Form 3L, Fuse 1, 부산대 AutoLab, KSAE Formula, 대학 3D프린터, SLA SLS 차이, 시제품 제작, 3D프린터 설치사례, 미래교역">
+<meta name="author" content="3D프린트(미래교역)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1319">
+<link rel="canonical" href="https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3D프린트(미래교역)">
+<meta property="og:title" content="부산대 자작자동차 AutoLab, Form 3L·Fuse 1로 흡기 다기관 제작">
+<meta property="og:description" content="CNC 가공비와 교내 FDM의 한계를 대형 SLA와 SLS로 넘은 대학 자작자동차 동아리 사례.">
+<meta property="og:url" content="https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html">
+<meta property="og:image" content="https://ecoceo32-coder.github.io/mirea-3dprint/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3D프린트(미래교역) 설치사례">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-11T10:00:00+09:00">
+<meta property="article:section" content="설치사례">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="부산대 자작자동차 AutoLab, Form 3L·Fuse 1로 흡기 다기관 제작">
+<meta name="twitter:description" content="CNC 비용과 교내 FDM의 한계를 대형 SLA·SLS로 넘은 대학 자작자동차 사례.">
+<meta name="twitter:image" content="https://ecoceo32-coder.github.io/mirea-3dprint/assets/img/og.jpg">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://ecoceo32-coder.github.io/mirea-3dprint/" },
+        { "@type": "ListItem", "position": 2, "name": "설치사례", "item": "https://ecoceo32-coder.github.io/mirea-3dprint/cases/" },
+        { "@type": "ListItem", "position": 3, "name": "부산대 자작자동차 AutoLab", "item": "https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html#article",
+      "headline": "부산대 자작자동차 AutoLab, Form 3L과 Fuse 1로 흡기 다기관을 출력하다",
+      "description": "부산대 자작자동차 동아리 AutoLab이 KSAE Formula A-Class 출전차의 흡기 다기관과 브레이크 부품을 Formlabs Form 3L·Fuse 1로 제작한 사례.",
+      "image": "https://ecoceo32-coder.github.io/mirea-3dprint/assets/img/og.jpg",
+      "inLanguage": "ko-KR",
+      "articleSection": "설치사례",
+      "keywords": "자작자동차, 흡기 다기관, Form 3L, Fuse 1, SLA, SLS, 대학 3D프린터, 시제품 제작",
+      "datePublished": "2026-12-11T10:00:00+09:00",
+      "dateModified": "2026-12-11T10:00:00+09:00",
+      "author": { "@id": "https://ecoceo32-coder.github.io/mirea-3dprint/#organization" },
+      "publisher": { "@id": "https://ecoceo32-coder.github.io/mirea-3dprint/#organization" },
+      "mainEntityOfPage": { "@id": "https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html" },
+      "about": [
+        { "@type": "Thing", "name": "산업용 3D프린터" },
+        { "@type": "Thing", "name": "자작자동차 부품 제작" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "흡기 다기관 같은 엔진 부품을 3D프린터로 만들어도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "열과 압력이 걸리는 부품은 소재와 사용 조건을 먼저 확인해야 합니다. 이 사례에서는 고온에서 견디고 외부와 차폐가 필요한 흡기 다기관을 대형 SLA 레진으로 제작했습니다. 실제 주행 엔진에 장착하는 부품이라면 내열·내압 요건을 담당 엔지니어와 확인하고, 필요하면 SLS 나일론이나 금속 가공과 병행하는 구성이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대학 동아리나 소규모 팀도 Form 3L 같은 대형 장비가 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "부품을 한 번에 출력해야 조립 오차와 후처리 시간을 줄일 수 있는 경우라면 대형 빌드 볼륨이 유리합니다. 다만 출력 빈도가 낮다면 Form 4L·Form 4 같은 모델로 나눠 출력하거나, 필요한 부품만 출력 서비스로 맡기는 방법도 있습니다. 상담에서 부품 크기와 연간 출력량을 기준으로 비교해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "FDM 프린터가 있는데 왜 SLA나 SLS를 추가해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FDM은 빠르고 저렴하지만 큰 부품의 정밀도, 표면 품질, 공기 누설이 문제가 되는 형상에는 한계가 있습니다. 이 사례에서는 큰 부품과 매끄러운 표면이 필요한 부분은 SLA, 내부가 비어 있고 강도가 필요한 기능성 부품은 SLS로 나눠 썼습니다. 기존 FDM은 초기 형상 검토용으로 함께 쓰는 구성이 현실적입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "도입 전에 샘플 출력을 받아볼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "검토용 샘플 출력과 장비 시연은 상담에서 일정과 범위를 협의해 진행합니다. 출력할 부품의 도면이나 용도, 필요한 물성을 함께 알려 주시면 더 정확히 안내할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이 사례의 장비는 지금도 살 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사례에 쓰인 Form 3L과 Fuse 1은 이후 라인업이 갱신되어, 현재는 대형 SLA Form 4L과 SLS Fuse 1+ 30W·Fuse X1로 구성할 수 있습니다. 빌드 볼륨과 소재, 후처리 구성은 상담에서 현재 판매 모델 기준으로 다시 정리해 드립니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="3D프린트(미래교역) 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+          <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#lineup">장비 라인업</a>
+      <a href="./" aria-current="page">설치사례</a>
+      <a href="../#fields">도입 분야</a>
+      <a href="../#process">도입 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="../#consult">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="drawer" id="mobile-nav">
+    <div class="wrap">
+      <ul>
+        <li><a href="../#lineup">장비 라인업</a></li>
+        <li><a href="./">설치사례</a></li>
+        <li><a href="../#fields">도입 분야</a></li>
+        <li><a href="../#process">도입 절차</a></li>
+        <li><a href="../#faq">자주 묻는 질문</a></li>
+        <li><a class="btn btn-primary" href="../#consult">상담 신청</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="article">
+        <nav class="crumbs" aria-label="현재 위치">
+          <a href="../">홈</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="./">설치사례</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">부산대 자작자동차 AutoLab</span>
+        </nav>
+        <div class="article-head">
+          <span class="kicker">Case 01 · Education · Motorsport</span>
+          <h1>부산대 자작자동차 AutoLab,<br>Form 3L과 Fuse 1로 흡기 다기관을 출력하다</h1>
+          <div class="article-meta">
+            <span>3D프린트(미래교역)</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><time datetime="2026-12-11">2026년 12월 11일</time></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>읽는 시간 약 6분</span>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h2>한눈에 보기</h2>
+          <dl>
+            <dt>현장</dt>
+            <dd>부산대학교 기계공학부 자동차 학술회 AutoLab (대학생 자작자동차 동아리)</dd>
+            <dt>과제</dt>
+            <dd>600cc 엔진용 흡기 다기관을 CNC로 가공하면 비용과 수정 위험이 크고, 교내 FDM으로는 크기·정밀도·재료가 부족</dd>
+            <dt>장비</dt>
+            <dd>Formlabs Form 3L (대형 SLA), Formlabs Fuse 1 (SLS)</dd>
+            <dt>결과</dt>
+            <dd>흡기 다기관과 브레이크 계통 부품을 직접 출력하고, 금속 가공 전 프로토타입 검증까지 한 번에 처리</dd>
+          </dl>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+          <b>목차</b>
+          <ol>
+            <li><a href="#team">어떤 팀이 무엇을 만들었나요?</a></li>
+            <li><a href="#problem">왜 CNC와 교내 FDM으로는 어려웠나요?</a></li>
+            <li><a href="#choice">Form 3L과 Fuse 1을 어떻게 나눠 썼나요?</a></li>
+            <li><a href="#parts">실제로 어떤 부품을 출력했나요?</a></li>
+            <li><a href="#effect">도입 효과는 무엇이었나요?</a></li>
+            <li><a href="#criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:56px;">
+    <div class="wrap">
+      <div class="article">
+        <div class="article-body">
+
+          <h2 id="team">어떤 팀이 무엇을 만들었나요?</h2>
+          <p>부산대학교 기계공학부 자동차 학술회 <strong>AutoLab</strong>은 학생들이 실제로 주행 가능한 차를 설계하고 제작하는 자작자동차 동아리입니다. 이들은 KSAE(한국자동차공학회)가 주최하는 대학생 자작자동차 대회의 Formula 부문에 출전했고, 그중에서도 600cc 고출력 엔진을 쓰는 A-Class에 처음 도전했습니다.</p>
+          <p>문제는 엔진 주변부였습니다. 외산 고출력 엔진의 헤드 블록에 붙는 <strong>흡기 다기관(인테이크 매니폴드)</strong>을 직접 만들어야 했는데, 이 부품은 고온을 견디면서 외부와 차폐가 되어야 하고, 공기가 새지 않도록 정밀하게 맞물려야 합니다. 학생 팀이 감당할 수 있는 방법으로 이 조건을 만족시키는 것이 이 사례의 출발점입니다.</p>
+
+          <h2 id="problem">왜 CNC와 교내 FDM으로는 어려웠나요?</h2>
+          <p>가장 견고한 방법은 알루미늄을 CNC로 깎는 것입니다. 하지만 큰 크기의 복잡한 형상을 정밀하게 가공하려면 비용이 크고, 설계를 한 번 수정하면 이미 깎은 부품을 되돌릴 수 없습니다. 학생 팀 입장에서는 금액도 부담이지만, 설계 실수가 곧 일정 지연으로 이어지는 점이 더 큰 위험이었습니다.</p>
+          <p>교내에 있던 FDM 방식 3D프린터도 대안이 되지 못했습니다. 흡기 다기관은 출력 크기가 크고, 공기 누출이 없어야 하며, 열에 견뎌야 하는데 FDM은 크기·정밀도·소재 선택에서 제약이 있었습니다. 출력 가능한 크기가 작아 큰 부품을 한 번에 만들기 어렵고, 재료를 자주 갈아야 하는 번거로움도 있었습니다.</p>
+          <div class="note-box">정리하면 이 현장의 조건은 세 가지였습니다. <strong>큰 부품을 한 번에</strong>, <strong>공기가 새지 않을 만큼 정밀하게</strong>, <strong>수정과 반복이 가능한 비용으로</strong>. 이 세 조건이 장비 선택의 기준이 되었습니다.</div>
+
+          <h2 id="choice">Form 3L과 Fuse 1을 어떻게 나눠 썼나요?</h2>
+          <p>팀은 대형 출력물을 맡길 수 있는 3D프린팅 전문기업을 찾다가 Formlabs 장비를 운용하는 파트너를 만났고, 두 가지 방식을 용도에 따라 나눠 쓰기로 했습니다.</p>
+          <ul class="bullets">
+            <li><strong>Form 3L (SLA, 레진)</strong> — 빌드 볼륨 335 × 200 × 300 mm의 대형 레진 프린터입니다. 큰 부품을 이음매 없이 한 번에 출력할 수 있고, 표면이 매끄러워 공기 통로처럼 내부 형상이 중요한 부품에 적합합니다. 레진 종류를 바꿔 부품마다 다른 물성을 선택할 수 있다는 점도 장점이었습니다.</li>
+            <li><strong>Fuse 1 (SLS, 나일론 파우더)</strong> — 레이저로 파우더를 소결하는 방식이라 서포트가 필요 없고, 내부가 비어 있는 형상도 만들 수 있습니다. 덕분에 후처리에 드는 시간과 비용을 줄일 수 있었고, 강도가 필요한 기능성 부품에 맞았습니다.</li>
+          </ul>
+          <p>두 방식을 함께 쓰면서 팀은 "출력할 수 있는 형상"과 "설계하고 싶은 형상" 사이에서 타협하지 않아도 되었습니다. 이 점은 단순히 부품 하나를 만든 것보다 설계 교육 측면에서 의미가 컸습니다.</p>
+
+          <h2 id="parts">실제로 어떤 부품을 출력했나요?</h2>
+          <p>출력물은 크게 두 갈래였습니다. 차량에 실제로 들어가는 부품과, 금속 가공 전에 형상과 치수를 검증하는 프로토타입입니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">부품</th><th scope="col">쓰임</th><th scope="col">방식</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>흡기 다기관</td><td>엔진 헤드 블록에 결합, 고온·차폐·기밀 요구</td><td>SLA (Form 3L)</td></tr>
+              <tr><td>브레이크 페달 거치대</td><td>복잡한 형상이지만 큰 하중을 받지 않는 실차 부품</td><td>SLA·SLS</td></tr>
+              <tr><td>제동등 하우징</td><td>실차 장착 하우징</td><td>SLA·SLS</td></tr>
+              <tr><td>브레이크 리저버 탱크 하우징</td><td>실차 장착 하우징</td><td>SLA·SLS</td></tr>
+              <tr><td>금속 가공 전 시제품</td><td>볼트 구멍 위치 등 치수 역설계 검증</td><td>SLA·SLS</td></tr>
+            </tbody>
+          </table>
+          <p>특히 프로토타입 활용이 실무적으로 컸습니다. 순정 부품의 볼트 구멍 크기와 위치처럼 한 번의 역설계로 맞추기 어려운 부분을 여러 번 출력해 보며 수치를 좁혀 갔고, 문제가 발견되면 설계를 바로 고쳐 다시 출력했습니다. 금속을 깎기 전에 형상을 검증하는 단계가 생기면서 최종 부품의 완성도와 제작 일정이 안정되었습니다.</p>
+
+          <figure>
+            <picture>
+              <source srcset="../assets/img/form-4l.webp" type="image/webp">
+              <img src="../assets/img/form-4l.jpg" alt="Formlabs Form 4L 대형 레진 3D프린터" width="900" height="790" loading="lazy">
+            </picture>
+            <figcaption>Form 4L — 이 사례에 쓰인 Form 3L의 후속 대형 SLA 모델입니다. 현재 라인업 기준으로는 Form 4L과 Fuse 1+ 30W 조합을 비교할 수 있습니다.</figcaption>
+          </figure>
+
+          <h2 id="effect">도입 효과는 무엇이었나요?</h2>
+          <p>팀이 정리한 변화는 비용 절감 하나로 요약되지 않습니다. 눈에 보이는 효과와, 그 뒤에 생긴 설계 역량을 나눠 볼 수 있습니다.</p>
+          <ul class="bullets">
+            <li><strong>외주·가공 비용과 대기 시간 감소</strong> — 큰 부품을 외부 CNC에 맡기지 않고 자체 출력으로 해결했습니다.</li>
+            <li><strong>수정이 두렵지 않은 설계</strong> — 다시 출력하면 되는 구조라, 형상 변경을 미루지 않고 시도할 수 있었습니다.</li>
+            <li><strong>후처리 부담 감소</strong> — SLS는 서포트가 없고 내부가 빈 형상도 가능해 후처리 시간이 줄었습니다.</li>
+            <li><strong>설계 근거 확보</strong> — 출력·검증 과정이 남아 보고서와 발표에 쓸 이론적 근거가 되었습니다.</li>
+          </ul>
+          <p>대학 동아리 사례지만, 같은 구조는 중소 제조사에도 그대로 적용됩니다. 금형이나 CNC로 바로 가지 않고, 3D프린팅으로 먼저 형상과 조립을 검증한 뒤 최종 공정을 결정하는 방식입니다.</p>
+
+          <h2 id="criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</h2>
+          <p>이 사례를 우리 회사에 대입할 때는 다음 네 가지를 먼저 정리하면 장비 구성이 빠르게 좁혀집니다.</p>
+          <ol style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li>가장 큰 부품의 <strong>치수</strong> — 빌드 볼륨이 결정됩니다.</li>
+            <li>표면 품질과 정밀도가 중요한지, 강도와 내구성이 중요한지 — SLA와 SLS 선택 기준입니다.</li>
+            <li>열·화학물질·마모 등 <strong>사용 환경</strong> — 레진·나일론 소재 종류가 달라집니다.</li>
+            <li>월 또는 연간 <strong>출력량과 반복 횟수</strong> — 장비 구매, 렌탈, 출력 서비스 중 무엇이 맞는지 갈립니다.</li>
+          </ol>
+          <div class="note-box">이 네 가지를 상담 신청서에 간단히 적어 주시면, 같은 용도의 사례를 기준으로 장비·소재·후처리 구성을 비교해 드립니다. 부품 도면이나 사진이 있으면 더 정확합니다.</div>
+
+          <div class="article-cta">
+            <h2>비슷한 부품을 검토하고 계신가요?</h2>
+            <p>출력 목적과 부품 크기, 수량을 알려 주시면 SLA·SLS 중 맞는 방식과 장비 구성을 정리해 견적과 함께 안내해 드립니다.</p>
+            <a class="btn btn-primary btn-lg" href="../#consult">도입 상담 신청</a>
+          </div>
+
+          <h2 id="faq">자주 묻는 질문</h2>
+          <div class="faq" style="margin-top:18px;">
+            <details>
+              <summary>흡기 다기관 같은 엔진 부품을 3D프린터로 만들어도 되나요?</summary>
+              <div class="a"><p>열과 압력이 걸리는 부품은 소재와 사용 조건을 먼저 확인해야 합니다. 이 사례에서는 고온에서 견디고 외부와 차폐가 필요한 흡기 다기관을 대형 SLA 레진으로 제작했습니다. 실제 주행 엔진에 장착하는 부품이라면 내열·내압 요건을 담당 엔지니어와 확인하고, 필요하면 SLS 나일론이나 금속 가공과 병행하는 구성이 안전합니다.</p></div>
+            </details>
+            <details>
+              <summary>대학 동아리나 소규모 팀도 Form 3L 같은 대형 장비가 필요한가요?</summary>
+              <div class="a"><p>부품을 한 번에 출력해야 조립 오차와 후처리 시간을 줄일 수 있는 경우라면 대형 빌드 볼륨이 유리합니다. 다만 출력 빈도가 낮다면 Form 4L·Form 4 같은 모델로 나눠 출력하거나, 필요한 부품만 출력 서비스로 맡기는 방법도 있습니다. 상담에서 부품 크기와 연간 출력량을 기준으로 비교해 드립니다.</p></div>
+            </details>
+            <details>
+              <summary>FDM 프린터가 있는데 왜 SLA나 SLS를 추가해야 하나요?</summary>
+              <div class="a"><p>FDM은 빠르고 저렴하지만 큰 부품의 정밀도, 표면 품질, 공기 누설이 문제가 되는 형상에는 한계가 있습니다. 이 사례에서는 큰 부품과 매끄러운 표면이 필요한 부분은 SLA, 내부가 비어 있고 강도가 필요한 기능성 부품은 SLS로 나눠 썼습니다. 기존 FDM은 초기 형상 검토용으로 함께 쓰는 구성이 현실적입니다.</p></div>
+            </details>
+            <details>
+              <summary>도입 전에 샘플 출력을 받아볼 수 있나요?</summary>
+              <div class="a"><p>검토용 샘플 출력과 장비 시연은 상담에서 일정과 범위를 협의해 진행합니다. 출력할 부품의 도면이나 용도, 필요한 물성을 함께 알려 주시면 더 정확히 안내할 수 있습니다.</p></div>
+            </details>
+            <details>
+              <summary>이 사례의 장비는 지금도 살 수 있나요?</summary>
+              <div class="a"><p>사례에 쓰인 Form 3L과 Fuse 1은 이후 라인업이 갱신되어, 현재는 대형 SLA Form 4L과 SLS Fuse 1+ 30W·Fuse X1로 구성할 수 있습니다. 빌드 볼륨과 소재, 후처리 구성은 상담에서 현재 판매 모델 기준으로 다시 정리해 드립니다.</p></div>
+            </details>
+          </div>
+
+          <p class="source-note">이 페이지는 Formlabs 국내 파트너가 공개한 AutoLab 도입 사례(엘코퍼레이션 Applications, 2023년 10월 게시)를 미래교역이 도입 검토 관점에서 새로 구성한 것입니다. 원문: <a href="https://www.lcorporation.co.kr/app_view.asp?idx=97&amp;t_name=BOARD3" target="_blank" rel="nofollow noopener">엘코퍼레이션 Applications — Formlabs X AutoLab</a>. 장비 사양은 Formlabs 제조사 공개 사양 기준이며, 실제 구성과 견적은 상담에서 안내합니다. 사진은 원문에서 가져오지 않고 자체 보유 이미지를 사용했습니다.</p>
+
+          <nav class="pager" aria-label="사례 이동">
+            <a href="./">← 설치사례 목록</a>
+            <span class="disabled">다음 사례 준비 중</span>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+              <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+        </a>
+        <p>Formlabs SLA·SLS 산업용 3D프린터와 전용 소재, 후처리 장비, 설치·교육, 기술지원을 제공합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>장비</h4>
+        <ul>
+          <li><a href="../#lineup">Form 4 / Form 4B</a></li>
+          <li><a href="../#lineup">Form 4L / Form 4BL</a></li>
+          <li><a href="../#lineup">Fuse 1+ 30W</a></li>
+          <li><a href="../#lineup">Fuse X1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="./">설치사례</a></li>
+          <li><a href="../#fields">도입 분야</a></li>
+          <li><a href="../#process">도입 절차</a></li>
+          <li><a href="../#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>문의</h4>
+        <ul>
+          <li><a class="footer-mail" href="mailto:ecoceo32@gmail.com">ecoceo32@gmail.com</a></li>
+          <li>상담 신청 폼으로 접수됩니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3D프린트(미래교역). All rights reserved.</span>
+      <span>본 사이트의 상담은 상담 신청 폼과 이메일로 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

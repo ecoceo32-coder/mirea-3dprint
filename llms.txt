@@ -60,9 +60,17 @@
 - 접수 확인 메일이 신청한 주소로 발송됩니다.
 - 입력한 이름·회사명·전화번호·이메일은 상담 응대 목적으로만 사용하며 제3자에게 제공하지 않습니다.
 
+## 설치사례
+
+- 별도 메뉴 [설치사례](https://ecoceo32-coder.github.io/mirea-3dprint/cases/)에서 국내외 기업·대학·병원의 Formlabs 도입 사례를 업종·과제·장비 구성 기준으로 정리해 게시합니다.
+- 게시 1호: [부산대 자작자동차 AutoLab, Form 3L과 Fuse 1로 흡기 다기관을 출력하다](https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html) — 600cc 엔진용 흡기 다기관과 브레이크 계통 부품을 대형 SLA(Form 3L)와 SLS(Fuse 1)로 제작해 CNC 비용과 교내 FDM의 한계를 넘은 사례.
+- 새 사례는 순차적으로 추가되며, 각 사례 페이지에 Article·FAQPage·BreadcrumbList 구조화 데이터를 넣습니다.
+
 ## 주요 페이지
 
 - [홈](https://ecoceo32-coder.github.io/mirea-3dprint/): 장비 라인업, 도입 분야, 도입 절차, 자주 묻는 질문, 상담 신청
+- [설치사례](https://ecoceo32-coder.github.io/mirea-3dprint/cases/): 업종별 3D프린터 도입 사례 모음
+- [설치사례 01 — 부산대 자작자동차 AutoLab](https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-01.html)
 - [상담 신청 폼](https://ecoceo32-coder.github.io/mirea-3dprint/#consult)
 - [상담 접수 완료 안내](https://ecoceo32-coder.github.io/mirea-3dprint/thanks.html)
 - [사이트맵](https://ecoceo32-coder.github.io/mirea-3dprint/sitemap.xml)
