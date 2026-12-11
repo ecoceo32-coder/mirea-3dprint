@@ -923,12 +923,12 @@ form { margin-top: 22px; }
 
 .case-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  grid-template-columns: 1fr;
+  gap: 18px;
 }
 .case-card {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -943,6 +943,8 @@ form { margin-top: 22px; }
 .case-cover {
   position: relative;
   display: flex;
+  width: 340px;
+  flex: none;
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
@@ -1183,11 +1185,11 @@ form { margin-top: 22px; }
 .pager .disabled { color: var(--muted); font-weight: 600; }
 
 @media (max-width: 960px) {
-  .case-grid { grid-template-columns: repeat(2, 1fr); }
+  .case-card { flex-direction: column; }
+  .case-cover { width: auto; min-height: 0; }
 }
 @media (max-width: 640px) {
   .page-head { padding: 28px 0 44px; }
-  .case-grid { grid-template-columns: 1fr; }
   .summary-card { padding: 20px 18px; }
   .summary-card dl { grid-template-columns: 1fr; gap: 4px 0; }
   .summary-card dd { margin-bottom: 8px; }
