@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ecoceo32-coder.github.io/mirea-3dprint/sitemap.xml
+Sitemap: https://3d-print.kr/sitemap.xml
