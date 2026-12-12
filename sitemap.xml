@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://ecoceo32-coder.github.io/mirea-3dprint/cases/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -21,6 +21,12 @@
   <url>
     <loc>https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-02.html</loc>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ecoceo32-coder.github.io/mirea-3dprint/cases/case-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
