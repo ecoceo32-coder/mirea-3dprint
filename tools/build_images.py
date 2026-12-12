@@ -76,7 +76,7 @@ d.text((70, 190), "3D프린트", font=f1, fill=(255, 255, 255))
 d.text((70, 262), "(미래교역)", font=f1, fill=(240, 90, 40))
 d.text((70, 366), "시제품에서 양산까지", font=f2, fill=(214, 219, 227))
 d.text((70, 406), "Formlabs SLA · SLS 도입 상담", font=f2, fill=(214, 219, 227))
-d.text((70, 520), "ecoceo32@gmail.com", font=f2, fill=(150, 158, 170))
+d.text((70, 520), "info@3d-print.kr", font=f2, fill=(150, 158, 170))
 
 og.save(OUT / "og.jpg", "JPEG", quality=88, optimize=True, progressive=True)
 og.save(OUT / "og.webp", "WEBP", quality=84, method=6)

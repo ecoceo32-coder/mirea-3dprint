@@ -67,7 +67,7 @@
   function submitFailed() {
     nativeFallback = true;
     setSending(false);
-    setStatus("err", "전송이 확인되지 않았습니다. 다시 한 번 눌러 주세요. 계속 안 되면 ecoceo32@gmail.com 으로 보내 주세요.");
+    setStatus("err", "전송이 확인되지 않았습니다. 다시 한 번 눌러 주세요. 계속 안 되면 info@3d-print.kr 으로 보내 주세요.");
   }
 
   function submitByAjax() {
