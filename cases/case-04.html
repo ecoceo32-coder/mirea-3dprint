@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단종 차량 부품, 15년치 재고 대신 필요한 만큼만 출력하는 방법 | 설치사례 04</title>
+<meta name="description" content="독일 1차 자동차 부품업체 Brose가 단종 차량 예비 부품을 Fuse 1 SLS와 나일론 12 파우더로 필요한 수량만 생산한 사례. 사출 성형 후 창고에 쌓아 두던 재고와 사출 금형 보관 부담을 줄이고, 빌드 일부만 채우면 약 12시간, 1,000개 이상이면 4일 걸리는 생산 조건까지 정리했습니다.">
+<meta name="keywords" content="단종 차량 부품 3D프린팅, 자동차 예비 부품 3D프린터, 사출 금형 대신 3D프린팅, SLS 나일론 부품, Fuse 1, Fuse 1+ 30W, Brose, 나일론 12 파우더, 소량 부품 생산, 기능성 부품 SLS, 3D프린터 설치사례, 미래교역">
+<meta name="author" content="3D프린트(미래교역)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1319">
+<link rel="canonical" href="https://3d-print.kr/cases/case-04.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3D프린트(미래교역)">
+<meta property="og:title" content="단종 차량 부품, 15년치 재고 대신 필요한 만큼만 출력하는 방법">
+<meta property="og:description" content="사출 성형으로 쌓아 두던 단종 부품 재고를, 필요할 때 필요한 수량만 SLS로. Brose의 Fuse 1 도입 사례입니다.">
+<meta property="og:url" content="https://3d-print.kr/cases/case-04.html">
+<meta property="og:image" content="https://3d-print.kr/assets/img/cases/case-04-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="나일론 파우더로 출력한 자동차 부품과 산업용 SLS 3D프린터가 있는 작업대 (참고용 연출 이미지)">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-14T07:30:00+09:00">
+<meta property="article:section" content="설치사례">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="단종 차량 부품, 15년치 재고 대신 필요한 만큼만 출력하는 방법">
+<meta name="twitter:description" content="연간 1만 개 미만 부품은 SLS로. Brose가 Fuse 1로 단종 예비 부품 재고 방식을 바꾼 사례입니다.">
+<meta name="twitter:image" content="https://3d-print.kr/assets/img/cases/case-04-og.jpg">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3d-print.kr/cases/case-04.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://3d-print.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "설치사례", "item": "https://3d-print.kr/cases/" },
+        { "@type": "ListItem", "position": 3, "name": "Brose 단종 차량 예비 부품 생산", "item": "https://3d-print.kr/cases/case-04.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://3d-print.kr/cases/case-04.html#article",
+      "headline": "단종 차량 부품, 15년치 재고 대신 필요한 만큼만 출력하는 방법",
+      "description": "독일 1차 자동차 부품업체 Brose가 단종 차량 예비 부품을 Formlabs Fuse 1 SLS와 나일론 12 파우더로 필요한 수량만 생산한 사례. 사출 성형 후 창고에 쌓아 두던 재고와 사출 금형 보관 부담을 줄인 제조·자동차 부품 사례입니다.",
+      "image": "https://3d-print.kr/assets/img/cases/case-04-og.jpg",
+      "inLanguage": "ko-KR",
+      "articleSection": "설치사례",
+      "keywords": "단종 차량 부품 3D프린팅, 자동차 예비 부품, 사출 금형 대체, SLS 나일론, Fuse 1, 나일론 12, 소량 부품 생산",
+      "datePublished": "2026-12-14T07:30:00+09:00",
+      "dateModified": "2026-12-14T07:30:00+09:00",
+      "author": { "@id": "https://3d-print.kr/#organization" },
+      "publisher": { "@id": "https://3d-print.kr/#organization" },
+      "mainEntityOfPage": { "@id": "https://3d-print.kr/cases/case-04.html" },
+      "about": [
+        { "@type": "Thing", "name": "산업용 3D프린터" },
+        { "@type": "Thing", "name": "자동차 단종 부품 생산" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3d-print.kr/cases/case-04.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "단종된 차량 부품을 3D프린팅으로 만들어도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례에서는 단종 모델용 예비 부품을 SLS 3D프린팅으로 생산하는 방식을 검증했고, 도어 핸들 모듈처럼 과거에 사출 성형으로 만들던 부품을 실제로 출력했습니다. 다만 자동차 부품은 완성차·부품 고객사의 품질 승인과 소재 검증 절차를 거쳐야 하므로, 3D프린팅이 곧바로 모든 부품의 양산을 대체한다고 보기는 어렵습니다. 어떤 부품을 어떤 물성 기준으로 검증해야 하는지 정해져 있다면 상담에서 검토 순서를 함께 정리해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "연간 1만 개 미만이면 SLS가 사출보다 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례의 담당자는 현재 연간 1만 개 미만으로 생산하는 부품은 SLS로 해결할 수 있다고 설명했습니다. 다만 유리함의 기준은 수량만이 아니라 부품 크기, 후처리 공정, 요구 정밀도, 재고를 보관하는 비용까지 함께 계산해야 합니다. 사출은 금형비가 초기 비용으로 크게 들어가고, SLS는 금형 없이 시작할 수 있는 대신 개당 소재·후처리 비용이 붙습니다. 연간 소요량과 부품 치수를 알려 주시면 어느 쪽이 유리한지 비교해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사례에 쓰인 Fuse 1은 지금도 살 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fuse 1은 이후 Fuse 1+ 30W로 라인업이 갱신되었습니다. Fuse 1+ 30W는 빌드 볼륨 165 x 165 x 300 mm(8.2 L)에 30 W 파이버 레이저, 레이어 두께 110 µm 사양이고, 나일론 12를 비롯해 나일론 11·12 GF·11 CF·TPU 90A를 쓸 수 있습니다. 더 큰 부품이나 더 많은 적재가 필요하면 330 x 330 x 565 mm 빌드의 Fuse X1을 검토합니다. 이 사례처럼 주력 부품이 주먹 크기라면 Fuse 1+ 30W로 대부분을 커버할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "나일론 파우더는 한 번 쓰면 버리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "버리지 않고 재사용합니다. 이 사례에서는 Fuse Sift에서 출력에 쓰고 남은 파우더를 체로 걸러 회수하고, 새 파우더와 섞는 비율을 설정할 수 있다고 설명합니다. 특정 물성이 필요할 때는 100% 새 파우더로, 그렇지 않으면 재생 파우더 비율을 높여 출력하는 식입니다. 실제 재생 비율은 부품의 강도·표면 요구와 품질 기준에 따라 정해야 하며, 파우더 관리 방식은 상담에서 안내합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "자동차 부품은 어떤 소재로 출력하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례는 현재 사출 부품에 쓰는 재료와 유사한 특성을 가진 Nylon 12 Powder를 사용했습니다. 이후 강성이나 내열, 내충격 같은 요구가 높아지면 유리 섬유가 들어간 Nylon 12 GF·Nylon 11 CF 같은 소재를 검토할 수 있고, 유연성이 필요한 부품에는 TPU 90A를 씁니다. 소재별 물성표와 실제 부품의 요구 조건을 비교해 선정하는 것이 안전하며, 필요하면 샘플 출력으로 확인할 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="3D프린트(미래교역) 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+          <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#lineup">장비 라인업</a>
+      <a href="./" aria-current="page">설치사례</a>
+      <a href="../#fields">도입 분야</a>
+      <a href="../#process">도입 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="../#consult">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="drawer" id="mobile-nav">
+    <div class="wrap">
+      <ul>
+        <li><a href="../#lineup">장비 라인업</a></li>
+        <li><a href="./">설치사례</a></li>
+        <li><a href="../#fields">도입 분야</a></li>
+        <li><a href="../#process">도입 절차</a></li>
+        <li><a href="../#faq">자주 묻는 질문</a></li>
+        <li><a class="btn btn-primary" href="../#consult">상담 신청</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="article">
+        <nav class="crumbs" aria-label="현재 위치">
+          <a href="../">홈</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="./">설치사례</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Brose 단종 부품</span>
+        </nav>
+        <div class="article-head">
+          <span class="kicker">Case 04 · Manufacturing · Automotive</span>
+          <h1>단종 차량 부품,<br>15년치 재고 대신<br>필요한 만큼만 출력한다면</h1>
+          <div class="article-meta">
+            <span>3D프린트(미래교역)</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><time datetime="2026-12-14">2026년 12월 14일</time></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>읽는 시간 약 7분</span>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h2>한눈에 보기</h2>
+          <dl>
+            <dt>현장</dt>
+            <dd>독일 Brose — 가족 소유 1차(Tier 1) 자동차 부품업체, 전 세계 24개국 약 25,000명 직원. 시트 프레임·도어 부품·전기 모터 등 메카트로닉스 부품 생산</dd>
+            <dt>과제</dt>
+            <dd>모델 단종 후에도 예비 부품 공급 의무가 있어, 수요를 예측해 사출 성형으로 미리 만들어 창고에 쌓아 두는 방식이 자원·공간·자금을 계속 묶어 둠</dd>
+            <dt>장비</dt>
+            <dd>Formlabs Fuse 1 (SLS) + Nylon 12 Powder, 후처리 통합 스테이션 Fuse Sift</dd>
+            <dt>결과</dt>
+            <dd>단종 부품을 필요할 때 필요한 수량만 출력. 빌드 일부만 채우면 약 12시간 야간 작업, 1,000개 이상 작은 부품이면 4일. 담당자는 "향후 15년간 필요한 부품과 사출 금형을 보관할 필요가 없다"고 정리</dd>
+          </dl>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+          <b>목차</b>
+          <ol>
+            <li><a href="#start">어떤 회사가 무엇을 바꾸려 했나요?</a></li>
+            <li><a href="#problem">왜 예비 부품 재고 방식이 부담이었나요?</a></li>
+            <li><a href="#choice">왜 사출 대신 SLS 3D프린터였나요?</a></li>
+            <li><a href="#operate">설치와 운영은 실제로 어땠나요?</a></li>
+            <li><a href="#effect">도입 효과는 무엇으로 확인되나요?</a></li>
+            <li><a href="#criteria">우리 회사에 적용하려면 무엇을 확인해야 하나요?</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:56px;">
+    <div class="wrap">
+      <div class="article">
+        <div class="article-body">
+
+          <figure class="figure-photo">
+            <picture>
+              <source srcset="../assets/img/cases/case-04.webp" type="image/webp">
+              <img src="../assets/img/cases/case-04.jpg" alt="나일론 파우더로 출력한 자동차 부품(도어 핸들 모듈, 시트 프레임 브래킷)이 놓인 작업대와 뒤편의 산업용 SLS 3D프린터 (참고용 연출 이미지)" width="1600" height="900" loading="eager" fetchpriority="high">
+            </picture>
+            <figcaption>참고용 연출 이미지 (SLS 나일론 자동차 부품 예시) — 실제 Brose의 생산 현장이나 실제 출력물 사진이 아니라, 사례 이해를 돕기 위해 만든 이미지입니다.</figcaption>
+          </figure>
+
+          <h2 id="start">어떤 회사가 무엇을 바꾸려 했나요?</h2>
+          <p><strong>Brose</strong>는 독일의 가족 소유 대기업이자 1차(Tier 1) 자동차 부품업체입니다. 전 세계 24개국에 걸쳐 약 <strong>25,000명</strong>의 직원을 두고 있고, 우리 주변에서 흔히 보는 차량용 부품을 만듭니다. 시트 프레임, 도어 부품, 다양한 전기 모터와 구동장치 같은 메카트로닉스 구성요소가 대표적인 제품군입니다.</p>
+          <p>이 회사에는 <strong>적층 제조(AM) 센터</strong>가 따로 있습니다. 시제품 제작과 공정·재료 개발, 검증을 한자리에서 처리하는 원스톱 작업장으로, 여기서 만든 부품이 전 세계로 공급됩니다. 시작은 약 10여 년 전 첫 FDM 방식 3D프린터를 들이면서였고, 이후 SLA(광경화성 수지), 분사 방식, SLS(선택적 레이저 소결), 금속 3D프린터까지 거의 모든 적층 제조 공정으로 역량을 넓혀 왔습니다.</p>
+          <p>이 사례의 주인공은 <strong>크리스찬 클라이레인(Christian Kleylein)</strong>님이 이끄는 팀입니다. 이들은 이미 여러 SLS 시스템을 운영하고 있었고, 유럽에서 <strong>Fuse 1을 가장 먼저 도입한 기업 중 하나</strong>가 되었습니다. 이미 SLS를 쓰던 회사가 굳이 한 대를 더 들인 이유가 이 사례의 핵심입니다.</p>
+
+          <h2 id="problem">왜 예비 부품 재고 방식이 부담이었나요?</h2>
+          <p>자동차 모델은 단종되지만, 부품 공급 의무는 끝나지 않습니다. 차가 도로에서 사라질 때까지 수리용 부품을 계속 공급해야 하기 때문입니다. 문제는 이 부품을 <strong>어떻게 마련하느냐</strong>였습니다.</p>
+          <p>전통적인 방식은 이렇습니다. 단종 모델의 예비 부품 수요를 예측하고, 필요한 모든 부품을 <strong>사출 성형</strong>으로 한 번에 찍어 낸 뒤 창고에 쌓아 둡니다. 수요 예측이 맞으면 문제가 없지만, 틀리면 팔리지 않는 재고가 되고, 그 재고를 담아 둘 공간과 금형을 보관할 장소, 여기에 묶인 자금까지 계속 남습니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"예비 부품을 쌓아두면, 자원과 공간, 그리고 자금이 크게 낭비되죠. 하지만 3D 프린팅으로 필요한 부품만 제작하면, 향후 15년간 필요로 하는 부품과 해당하는 사출 금형을 보관할 필요가 없습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 크리스찬 클라이레인(Christian Kleylein), 원문 인터뷰</p>
+          </blockquote>
+          <p>수요가 아예 없는 것도 아닙니다. 단종 모델의 부품 교체 수요는 꾸준히 들어오지만, 미리 찍어 둔 재고는 언젠가 소모됩니다. 결국 <strong>"얼마나 쌓아 둘 것인가"를 계속 다시 계산해야 하는 구조</strong>였고, 이 지점에서 생산 방식을 바꾸는 선택이 나왔습니다.</p>
+
+          <h2 id="choice">왜 사출 대신 SLS 3D프린터였나요?</h2>
+          <p>Brose가 먼저 Fuse 1과 Nylon 12 Powder를 투입한 곳은 <strong>기능성 시제품 제작</strong>이었습니다. 나일론 12 파우더는 기존에 쓰던 재료와 유사한 특성을 갖고 있어, 시제품 단계에서 기존 부품과 비슷한 조건으로 검증할 수 있었습니다. 그다음 단계로 검증한 것이 <strong>단종 제품용 예비 부품</strong>입니다.</p>
+          <p>선택의 기준은 수량이었습니다. 클라이레인님은 <strong>"현재 연간 1만 개 미만으로 생산하는 부품은 SLS로 해결할 수 있다"</strong>고 정리합니다. 사출은 금형을 만들어야 하므로 어느 정도 물량이 받쳐 줘야 하지만, 그 아래 구간에서는 금형 없이 바로 찍어 내는 SLS가 더 현실적이라는 판단입니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">사출 성형 + 재고 적재</th><th scope="col">SLS 즉시 생산</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>시작 조건</td><td>금형 제작 선행</td><td>도면만 있으면 출력</td></tr>
+              <tr><td>수량 결정</td><td>수요를 미리 예측해 일괄 생산</td><td>필요할 때 필요한 만큼</td></tr>
+              <tr><td>남는 것</td><td>팔리지 않는 재고, 보관 공간, 금형</td><td>파우더는 회수해 재사용</td></tr>
+              <tr><td>이 사례의 적용 구간</td><td>연간 1만 개 이상 부품</td><td>연간 1만 개 미만 부품, 단종 예비 부품</td></tr>
+            </tbody>
+          </table>
+          <p>장비 크기에 대한 선입견도 다시 확인했습니다. 자동차 부품이라고 하면 대형 프린터가 필요할 것 같지만, 클라이레인님은 <strong>출력하는 부품의 80%가 주먹 크기</strong>라고 설명합니다. 그 크기가 사실상 최대치여서, 작은 부품은 모두 Fuse 1의 빌드 볼륨으로 처리할 수 있었습니다. 나머지는 정말 큰 부품과 중간 크기 몇 종뿐이었습니다.</p>
+          <div class="note-box">정리하면 이 현장의 조건은 세 가지였습니다. <strong>금형 없이 시작할 수 있는 최소 물량</strong>, <strong>기존 사출 부품과 견줄 수 있는 재료 물성</strong>, <strong>데스크톱급 설치 공간에서 돌릴 수 있는 장비 크기</strong>. 이 세 조건이 장비 선택의 기준이 되었습니다.</div>
+
+          <h2 id="operate">설치와 운영은 실제로 어땠나요?</h2>
+          <p>이미 대형 산업용 프린터를 여러 대 운영하던 회사였기 때문에, 설치 난이도에 대한 평가가 특히 현실적입니다. 클라이레인님은 대형 프린터의 경우 설치와 실행에 <strong>일주일</strong>이 걸리곤 하지만, Fuse 1은 과정이 아주 간단했다고 말합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"설치 작업은 매우 쉬웠습니다. 에어컨이 있는 밀폐된 공간이 있다면 바로 준비할 수 있습니다. 공간이 많이 차지하지 않아서 아주 좋습니다. 사실상 별도의 보정 작업은 필요 없습니다. 수평만 유지하면 되거든요."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 크리스찬 클라이레인(Christian Kleylein), 원문 인터뷰</p>
+          </blockquote>
+          <p>생산 조건도 팀이 직접 측정했습니다. 빌드 챔버에 일부 부품만 넣으면 <strong>약 12시간의 야간 작업</strong>으로 한 회차가 끝나고, 작은 부품을 <strong>1,000개 이상</strong> 가득 채우면 <strong>4일</strong>이 걸렸습니다. 정밀도에 대해서는 부품 치수에 오차가 있더라도 항상 같은 방식으로 오차가 생긴다는 점을 확인했고, 그래서 공정을 최적화하면 결국 정확한 부품을 얻을 수 있다고 설명합니다.</p>
+          <p>후처리는 <strong>Fuse Sift</strong>가 한 기기에서 처리합니다. 부품 추출, 파우더 회수, 저장, 혼합이 한 몸에 들어 있어, 예전처럼 후처리 장비를 따로 붙이거나 믹싱 장비를 직접 설계할 필요가 없습니다. 기기 안에서 파우더를 체로 걸러 큰 입자를 회수하고, 재생 파우더 비율을 원하는 대로 설정합니다. 특정 물성이 필요하면 100% 새 파우더로, 그렇지 않으면 재생 파우더 비중을 높여 출력합니다.</p>
+          <ul class="bullets">
+            <li><strong>인력 부담</strong> — 소규모 작업장 기준으로 한 사람이 근무 시간의 4분의 1만 투입해도 운영이 됩니다.</li>
+            <li><strong>재시작 속도</strong> — 30분 이내에 프린터를 다시 시작할 수 있습니다.</li>
+            <li><strong>연속 가동</strong> — 24시간 연중무휴로 돌릴 수 있고, 멈추는 때는 빌드 작업이 충분히 진행되지 않거나 주말에 쉬는 경우뿐이라고 합니다.</li>
+            <li><strong>소프트웨어</strong> — 출력 준비 소프트웨어는 무료로 제공되고, 준비 속도가 빠르며 사용법이 단순합니다.</li>
+          </ul>
+
+          <h2 id="effect">도입 효과는 무엇으로 확인되나요?</h2>
+          <p>이 사례의 성과는 출력 속도 자체보다 <strong>재고를 만들지 않는 생산 방식으로 바꾼 것</strong>에 있습니다. 원문에 제시된 조건과 수치를 정리하면 다음과 같습니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>회사 규모</td><td>1차 자동차 부품업체, 전 세계 24개국 약 25,000명</td></tr>
+              <tr><td>SLS 적용 구간</td><td>연간 생산량 1만 개 미만 부품</td></tr>
+              <tr><td>부품 크기 분포</td><td>출력 부품의 80%가 주먹 크기</td></tr>
+              <tr><td>생산 시간</td><td>빌드 일부만 채우면 약 12시간(야간 작업), 작은 부품 1,000개 이상이면 4일</td></tr>
+              <tr><td>재고·금형</td><td>향후 15년간 필요한 부품과 사출 금형을 보관할 필요가 없다고 정리</td></tr>
+              <tr><td>운영 인력</td><td>소규모 작업장 기준 근무 시간의 1/4 투입으로 운영</td></tr>
+            </tbody>
+          </table>
+          <p>폐기물 측면도 함께 언급됩니다. 파우더를 재사용할 수 있어 버릴 필요가 없고, 재활용 처리해야 할 다른 화학물질도 나오지 않습니다. 원문은 이 회사가 <strong>다음 해 말까지 모든 SLS 프린터를 폐기물 배출 없이 운영할 것</strong>으로 예상한다고 전합니다. 부품을 쌓아 두지 않는 생산 방식은 공간과 자금뿐 아니라 폐기물에서도 차이를 만든다는 설명입니다.</p>
+          <p>고객 반응도 긍정적입니다. Brose의 일부 고객은 3D프린팅으로 부품을 만든다는 방식에 우호적이고, 생산 과정에서 폐기물이 거의 나오지 않는다는 점을 좋게 본다고 합니다.</p>
+
+          <h2 id="criteria">우리 회사에 적용하려면 무엇을 확인해야 하나요?</h2>
+          <p>이 사례는 대기업 자동차 부품업체의 이야기지만, 판단 기준은 단종·교체 부품을 관리하는 중견·중소 제조사에도 그대로 적용됩니다. 상담 전에 다음 다섯 가지를 정리해 두면 구성이 빠르게 좁혀집니다.</p>
+          <ol style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li>단종·교체 부품의 <strong>목록과 연간 소요 수량</strong> — 사출을 유지할 구간과 3D프린팅으로 돌릴 구간이 나뉩니다.</li>
+            <li>부품의 <strong>최대 치수와 크기 분포</strong> — 주력 부품이 주먹 크기라면 데스크톱급 SLS로 충분합니다.</li>
+            <li>필요한 <strong>재료 물성</strong> — 기존 사출 부품과 비슷한 강도·내열이 필요한지, 유연성이 필요한지에 따라 소재가 달라집니다.</li>
+            <li><strong>후처리 공간과 담당 인력</strong> — 파우더 회수 장비와 보관 공간, 운영 시간을 미리 정해야 합니다.</li>
+            <li><strong>품질 승인 요건</strong> — 자동차 부품은 고객사 품질 기준과 소재 검증 절차가 별도로 필요합니다.</li>
+          </ol>
+          <div class="note-box">이 다섯 가지를 상담 신청서에 간단히 적어 주시면, 같은 용도의 사례를 기준으로 장비·소재·후처리 구성을 비교해 드립니다. 현재 사출로 만들고 있는 부품의 도면이나 사진이 있으면 더 정확합니다.</div>
+
+          <div class="article-cta">
+            <h2>쌓아 둘 재고를 줄이고 싶으신가요?</h2>
+            <p>단종·교체 부품 목록과 연간 소요 수량, 부품 최대 치수, 필요한 재료 물성을 알려 주시면 SLS 장비 구성과 소재, 후처리 조합을 견적과 함께 정리해 드립니다.</p>
+            <a class="btn btn-primary btn-lg" href="../#consult">도입 상담 신청</a>
+          </div>
+
+          <h2 id="faq">자주 묻는 질문</h2>
+          <div class="faq" style="margin-top:18px;">
+            <details>
+              <summary>단종된 차량 부품을 3D프린팅으로 만들어도 되나요?</summary>
+              <div class="a"><p>이 사례에서는 단종 모델용 예비 부품을 SLS 3D프린팅으로 생산하는 방식을 검증했고, 도어 핸들 모듈처럼 과거에 사출 성형으로 만들던 부품을 실제로 출력했습니다. 다만 자동차 부품은 완성차·부품 고객사의 품질 승인과 소재 검증 절차를 거쳐야 하므로, 3D프린팅이 곧바로 모든 부품의 양산을 대체한다고 보기는 어렵습니다. 어떤 부품을 어떤 물성 기준으로 검증해야 하는지 정해져 있다면 상담에서 검토 순서를 함께 정리해 드립니다.</p></div>
+            </details>
+            <details>
+              <summary>연간 1만 개 미만이면 SLS가 사출보다 유리한가요?</summary>
+              <div class="a"><p>이 사례의 담당자는 현재 연간 1만 개 미만으로 생산하는 부품은 SLS로 해결할 수 있다고 설명했습니다. 다만 유리함의 기준은 수량만이 아니라 부품 크기, 후처리 공정, 요구 정밀도, 재고를 보관하는 비용까지 함께 계산해야 합니다. 사출은 금형비가 초기 비용으로 크게 들어가고, SLS는 금형 없이 시작할 수 있는 대신 개당 소재·후처리 비용이 붙습니다. 연간 소요량과 부품 치수를 알려 주시면 어느 쪽이 유리한지 비교해 드립니다.</p></div>
+            </details>
+            <details>
+              <summary>사례에 쓰인 Fuse 1은 지금도 살 수 있나요?</summary>
+              <div class="a"><p>Fuse 1은 이후 Fuse 1+ 30W로 라인업이 갱신되었습니다. Fuse 1+ 30W는 빌드 볼륨 165 x 165 x 300 mm(8.2 L)에 30 W 파이버 레이저, 레이어 두께 110 µm 사양이고, 나일론 12를 비롯해 나일론 11·12 GF·11 CF·TPU 90A를 쓸 수 있습니다. 더 큰 부품이나 더 많은 적재가 필요하면 330 x 330 x 565 mm 빌드의 Fuse X1을 검토합니다. 이 사례처럼 주력 부품이 주먹 크기라면 Fuse 1+ 30W로 대부분을 커버할 수 있습니다.</p></div>
+            </details>
+            <details>
+              <summary>나일론 파우더는 한 번 쓰면 버리나요?</summary>
+              <div class="a"><p>버리지 않고 재사용합니다. 이 사례에서는 Fuse Sift에서 출력에 쓰고 남은 파우더를 체로 걸러 회수하고, 새 파우더와 섞는 비율을 설정할 수 있다고 설명합니다. 특정 물성이 필요할 때는 100% 새 파우더로, 그렇지 않으면 재생 파우더 비율을 높여 출력하는 식입니다. 실제 재생 비율은 부품의 강도·표면 요구와 품질 기준에 따라 정해야 하며, 파우더 관리 방식은 상담에서 안내합니다.</p></div>
+            </details>
+            <details>
+              <summary>자동차 부품은 어떤 소재로 출력하나요?</summary>
+              <div class="a"><p>이 사례는 현재 사출 부품에 쓰는 재료와 유사한 특성을 가진 Nylon 12 Powder를 사용했습니다. 이후 강성이나 내열, 내충격 같은 요구가 높아지면 유리 섬유가 들어간 Nylon 12 GF·Nylon 11 CF 같은 소재를 검토할 수 있고, 유연성이 필요한 부품에는 TPU 90A를 씁니다. 소재별 물성표와 실제 부품의 요구 조건을 비교해 선정하는 것이 안전하며, 필요하면 샘플 출력으로 확인할 수 있습니다.</p></div>
+            </details>
+          </div>
+
+          <p class="source-note">이 페이지는 Formlabs 국내 파트너가 공개한 독일 Brose의 Fuse 1 도입 사례(엘코퍼레이션 Applications)를 미래교역이 도입 검토 관점에서 새로 구성한 것입니다. 원문: <a href="https://www.lcorporation.co.kr/app_view.asp?idx=82&amp;t_name=BOARD3" target="_blank" rel="nofollow noopener">엘코퍼레이션 Applications — Fuse 1 X Brose</a>. 본문의 수치와 인터뷰 인용은 원문에 공개된 내용을 사례 시점 기준으로 정리했으며, 원문 문장을 그대로 전재하지 않고 재구성했습니다. 장비 사양은 Formlabs 제조사 공개 사양 기준이고, 실제 구성과 견적은 상담에서 안내합니다. 사진은 원문에서 가져오지 않았습니다. 본문 상단 이미지는 같은 사례 구성(SLS 나일론 자동차 부품과 산업용 SLS 장비)을 보여 주기 위한 참고용 연출 이미지로, 실제 Brose의 생산 현장이나 제작물 사진이 아닙니다.</p>
+
+          <nav class="pager" aria-label="사례 이동">
+            <a href="./">← 설치사례 목록</a>
+            <a href="case-03.html">이전 사례: 치과대학 치의학 실습 모형</a>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+              <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+        </a>
+        <p>Formlabs SLA·SLS 산업용 3D프린터와 전용 소재, 후처리 장비, 설치·교육, 기술지원을 제공합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>장비</h4>
+        <ul>
+          <li><a href="../#lineup">Form 4 / Form 4B</a></li>
+          <li><a href="../#lineup">Form 4L / Form 4BL</a></li>
+          <li><a href="../#lineup">Fuse 1+ 30W</a></li>
+          <li><a href="../#lineup">Fuse X1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="./">설치사례</a></li>
+          <li><a href="../#fields">도입 분야</a></li>
+          <li><a href="../#process">도입 절차</a></li>
+          <li><a href="../#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>문의</h4>
+        <ul>
+          <li><a class="footer-mail" href="mailto:info@3d-print.kr">info@3d-print.kr</a></li>
+          <li class="footer-contact">상담 : 미래교역 이정엽 부장 <a class="footer-tel" href="tel:010-9977-8599">010-9977-8599</a></li>
+          <li>상담 신청 폼으로 접수됩니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3D프린트(미래교역). All rights reserved.</span>
+      <span>본 사이트의 상담은 상담 신청 폼과 이메일, 전화로 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

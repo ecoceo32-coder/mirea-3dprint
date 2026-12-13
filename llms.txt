@@ -99,6 +99,7 @@
 - 게시 1호: [부산대 자작자동차 AutoLab, Form 3L과 Fuse 1로 흡기 다기관을 출력하다](https://3d-print.kr/cases/case-01.html) — 600cc 엔진용 흡기 다기관과 브레이크 계통 부품을 대형 SLA(Form 3L)와 SLS(Fuse 1)로 제작해 CNC 비용과 교내 FDM의 한계를 넘은 사례.
 - 게시 2호: [만드로(Mand.ro), 맞춤형 전자의수를 Fuse 1 SLS로 만드는 이유](https://3d-print.kr/cases/case-02.html) — 절단 장애인 맞춤형 전자의수를 SLS(Fuse 1)로 제작. 0.05mm 내부 정밀도와 1회 40~50개 부품, 약 6시간 생산 사이클로 FDM·DLP의 한계를 넘은 의료·재활 사례.
 - 게시 3호: [치과대학 실습 모형, 값비싼 타이포돈트 대신 3D프린팅 인공 치아를 쓰는 이유](https://3d-print.kr/cases/case-03.html) — 터키 차낙칼레 온세키즈 마트 대학(COMU) 치의학부가 Form 3B 레진 3D프린터로 해부학적 인공 치아 모형 13,000개 이상을 제작. 원문 기준 모형 단가 개당 2달러로 타이포돈트(개당 50~300달러)를 대체하고, 교차 감염 위험과 기증 치아 수급 문제를 해소한 교육·치의학 사례.
+- 게시 4호: [단종 차량 부품, 15년치 재고 대신 필요한 만큼만 출력하는 방법](https://3d-print.kr/cases/case-04.html) — 독일 1차 자동차 부품업체 Brose가 단종 모델 예비 부품을 Fuse 1 SLS와 나일론 12 파우더로 필요한 수량만 생산. 사출 성형 후 재고를 쌓아 두던 방식과 사출 금형 보관 부담을 줄인 제조·자동차 부품 사례(연간 1만 개 미만 부품은 SLS, 주력 부품 80%가 주먹 크기, 1,000개 이상 출력 시 4일).
 - 새 사례는 순차적으로 추가되며, 각 사례 페이지에 Article·FAQPage·BreadcrumbList 구조화 데이터를 넣습니다.
 
 ## 주요 페이지
@@ -108,6 +109,7 @@
 - [설치사례 01 — 부산대 자작자동차 AutoLab](https://3d-print.kr/cases/case-01.html)
 - [설치사례 02 — 만드로(Mand.ro) 맞춤형 전자의수](https://3d-print.kr/cases/case-02.html)
 - [설치사례 03 — 치과대학 치의학 실습 모형(COMU)](https://3d-print.kr/cases/case-03.html)
+- [설치사례 04 — 단종 차량 예비 부품 생산(Brose)](https://3d-print.kr/cases/case-04.html)
 - [상담 신청 폼](https://3d-print.kr/#consult)
 - [상담 접수 완료 안내](https://3d-print.kr/thanks.html)
 - [사이트맵](https://3d-print.kr/sitemap.xml)
@@ -116,4 +118,4 @@
 
 - 사양·소재·소프트웨어 표기는 Formlabs 제조사 공개 자료(2026년 12월 확인) 기준입니다.
 - 사이트에는 전화번호가 표시되어 있지 않으며, 상담은 신청 폼과 이메일로 접수합니다.
-- 이 문서는 사이트에 실제로 게시된 내용만 정리한 llms.txt입니다. 작성일: 2026-12-13.
+- 이 문서는 사이트에 실제로 게시된 내용만 정리한 llms.txt입니다. 작성일: 2026-12-14.
