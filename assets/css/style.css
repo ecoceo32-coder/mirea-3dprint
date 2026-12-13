@@ -755,12 +755,15 @@ form { margin-top: 22px; }
 }
 .footer-col li { margin-bottom: 9px; font-size: 14.5px; }
 .footer-col a:hover { color: #fff; }
-.footer-mail {
+.footer-mail,
+.footer-tel {
   font-weight: 700;
   color: #fff;
   border-bottom: 1px solid rgba(255, 255, 255, .3);
   padding-bottom: 2px;
 }
+.footer-tel { white-space: nowrap; }
+.footer-contact { color: #b6bec8; }
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
