@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사출 금형을 기다리는 동안, 지그와 치공구를 직접 출력한다면 | 설치사례 05</title>
+<meta name="description" content="미국 사출 성형 계약 제조사 Tessy Plastics가 Fuse 1 SLS와 나일론 파우더로 사출 라인의 타이밍 벨트 풀리와 공압 피팅 탈착 공구를 출력한 사례. 새 금형을 기다리는 동안 출력한 풀리를 최종 사용 부품으로 투입해 수천 개를 생산했고, 손상 시 개당 20~30달러인 피팅을 보호하는 맞춤 공구를 며칠 만에 현장에 투입했습니다.">
+<meta name="keywords" content="사출 지그 3D프린팅, 치공구 3D프린터, 사출 공정 툴링, 사내 SLS 도입, 나일론 파우더, Fuse 1, SLS 지그, 피팅 도구, 금형 리드타임, 사출 성형 자동화, 소량 부품 생산, 3D프린터 설치사례, 미래교역">
+<meta name="author" content="3D프린트(미래교역)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1319">
+<link rel="canonical" href="https://3d-print.kr/cases/case-05.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3D프린트(미래교역)">
+<meta property="og:title" content="사출 금형을 기다리는 동안, 지그와 치공구를 직접 출력한다면">
+<meta property="og:description" content="금형을 기다리는 공백을 SLS로 메운 사출 성형 현장. 출력 풀리를 최종 사용 부품으로 쓴 Tessy Plastics의 Fuse 1 사례입니다.">
+<meta property="og:url" content="https://3d-print.kr/cases/case-05.html">
+<meta property="og:image" content="https://3d-print.kr/assets/img/cases/case-05-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="나일론으로 출력한 타이밍 벨트 풀리와 맞춤 피팅 공구, 뒤편의 사출 성형기 (참고용 연출 이미지)">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-15T07:30:00+09:00">
+<meta property="article:section" content="설치사례">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="사출 금형을 기다리는 동안, 지그와 치공구를 직접 출력한다면">
+<meta name="twitter:description" content="출력한 풀리를 최종 사용 부품으로, 맞춤 피팅 공구를 며칠 만에 현장에. Tessy Plastics의 Fuse 1 SLS 사례입니다.">
+<meta name="twitter:image" content="https://3d-print.kr/assets/img/cases/case-05-og.jpg">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3d-print.kr/cases/case-05.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://3d-print.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "설치사례", "item": "https://3d-print.kr/cases/" },
+        { "@type": "ListItem", "position": 3, "name": "Tessy Plastics 사출 공정 지그·치공구", "item": "https://3d-print.kr/cases/case-05.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://3d-print.kr/cases/case-05.html#article",
+      "headline": "사출 금형을 기다리는 동안, 지그와 치공구를 직접 출력한다면",
+      "description": "미국 사출 성형 계약 제조사 Tessy Plastics가 Formlabs Fuse 1 SLS와 나일론 파우더를 사내에 들여, 사출 라인용 타이밍 벨트 풀리와 공압 피팅 탈착 공구, 대체 부품을 출력한 제조·사출 공정 사례입니다.",
+      "image": "https://3d-print.kr/assets/img/cases/case-05-og.jpg",
+      "inLanguage": "ko-KR",
+      "articleSection": "설치사례",
+      "keywords": "사출 지그 3D프린팅, 치공구, 사내 SLS, Fuse 1, 나일론 파우더, 금형 리드타임, 피팅 도구",
+      "datePublished": "2026-12-15T07:30:00+09:00",
+      "dateModified": "2026-12-15T07:30:00+09:00",
+      "author": { "@id": "https://3d-print.kr/#organization" },
+      "publisher": { "@id": "https://3d-print.kr/#organization" },
+      "mainEntityOfPage": { "@id": "https://3d-print.kr/cases/case-05.html" },
+      "about": [
+        { "@type": "Thing", "name": "산업용 3D프린터" },
+        { "@type": "Thing", "name": "사출 성형 공정 툴링" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3d-print.kr/cases/case-05.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "지그나 치공구를 3D프린팅으로 만들면 강도가 충분한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례에서는 나일론 SLS로 출력한 타이밍 벨트 풀리를 사출 성형기에 붙여 최종 사용 부품으로 썼고, 3주가 지나도 새것처럼 보이면서 기능을 유지했습니다. 원문은 나일론이 사출 성형으로 만든 부품과 유사한 기계적 특성을 가진 열가소성 수지라고 설명합니다. 다만 실제 하중과 온도, 마모 조건은 부품마다 다르므로, 기존 금속·수지 지그가 받던 힘을 기준으로 소재와 형상을 검토해야 합니다. 도면이나 사용 조건을 알려 주시면 같은 용도의 사례를 기준으로 비교해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D프린터가 사출 금형을 대체할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례에서 Fuse 1은 금형을 대체한 장비가 아니라, 금형을 기다리는 공백과 현장의 자잘한 손실을 메우는 장비였습니다. 고객이 설계를 바꿔 새 금형이 필요해졌을 때 그 금형이 나올 때까지 생산을 멈추지 않도록 출력 풀리를 투입했고, 공압 피팅 보호 공구와 설비 대체 부품도 출력했습니다. 양산 수량이 많은 부품은 여전히 사출이 유리하고, 그 아래 구간과 공정 주변 도구를 3D프린팅으로 가져가는 구성이 현실적입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "외주 SLS와 사내 SLS는 무엇이 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례의 담당자는 외주 SLS가 설계를 한 번 보내면 출력 기회가 사실상 한 번뿐이고, 결과물이 몇 주 뒤에 도착해 수정할 여지가 없다고 설명합니다. 사내에 장비가 있으면 며칠 안에 여러 번 출력해 형상을 고쳐 가며 최적화할 수 있고, 현장에서 문제가 생긴 당일 대응도 가능합니다. 반복해서 출력하는 지그·공구라면 사내 보유가 유리해지는 지점이 여기에 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사례에 쓰인 Fuse 1은 지금도 살 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fuse 1은 이후 Fuse 1+ 30W로 라인업이 갱신되었습니다. Fuse 1+ 30W는 빌드 볼륨 165 x 165 x 300 mm(8.2 L), 30 W 파이버 레이저, 레이어 두께 110 µm 사양이고, 나일론 12를 비롯해 나일론 11·12 GF·11 CF·TPU 90A를 쓸 수 있습니다. 더 큰 지그나 긴 부품이 필요하면 330 x 330 x 565 mm 빌드의 Fuse X1을 검토합니다. 사출 라인 지그는 대부분 손에 들 수 있는 크기여서 Fuse 1+ 30W로 상당 부분을 커버할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "맞춤 공구 하나로 실제 얼마를 아낄 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례에서는 공압 푸시 투 커넥트 피팅이 손상되면 교체에 개당 20~30달러가 든다고 설명하고, 피팅 탈착용 맞춤 공구를 출력해 손상 자체를 줄였습니다. 원문은 Fuse 1의 부품당 비용이 낮아 교체 부품을 사는 대신 공구를 만드는 편이 더 저렴하다고 정리합니다. 다만 실제 절감액은 현장의 손상 빈도와 교체 주기에 따라 달라지므로, 손상이 잦은 부품과 교체 단가를 먼저 정리해 두면 계산이 쉬워집니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="3D프린트(미래교역) 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+          <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#lineup">장비 라인업</a>
+      <a href="./" aria-current="page">설치사례</a>
+      <a href="../#fields">도입 분야</a>
+      <a href="../#process">도입 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="../#consult">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="drawer" id="mobile-nav">
+    <div class="wrap">
+      <ul>
+        <li><a href="../#lineup">장비 라인업</a></li>
+        <li><a href="./">설치사례</a></li>
+        <li><a href="../#fields">도입 분야</a></li>
+        <li><a href="../#process">도입 절차</a></li>
+        <li><a href="../#faq">자주 묻는 질문</a></li>
+        <li><a class="btn btn-primary" href="../#consult">상담 신청</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="article">
+        <nav class="crumbs" aria-label="현재 위치">
+          <a href="../">홈</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="./">설치사례</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Tessy Plastics 사출 공정 툴링</span>
+        </nav>
+        <div class="article-head">
+          <span class="kicker">Case 05 · Manufacturing · Injection Molding</span>
+          <h1>사출 금형을 기다리는 동안,<br>지그와 치공구를<br>직접 출력한다면</h1>
+          <div class="article-meta">
+            <span>3D프린트(미래교역)</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><time datetime="2026-12-15">2026년 12월 15일</time></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>읽는 시간 약 7분</span>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h2>한눈에 보기</h2>
+          <dl>
+            <dt>현장</dt>
+            <dd>미국 Tessy Plastics — 의료·제약·진단·소비재 산업용 맞춤 사출 성형 계약 제조사. 제품 설계·개발, 신속 프로토타이핑, 금형 설계·제작, 의료 자동화 설계·제작, 플라스틱 사출 성형을 직접 수행</dd>
+            <dt>과제</dt>
+            <dd>프로토타이핑 도중 고객이 설계를 바꾸면 새 금형이 필요해 그동안 생산이 멈춤. 외주 SLS는 한 번 보내면 몇 주 뒤 도착해 수정 기회가 사실상 한 번뿐. 현장 공압 피팅은 손상되면 개당 20~30달러가 드는 소모품</dd>
+            <dt>장비</dt>
+            <dd>Formlabs Fuse 1 (SLS) + 나일론 파우더 — 회사가 처음 들인 사내 나일론 파우더 프린터</dd>
+            <dt>결과</dt>
+            <dd>새 금형을 기다리는 동안 출력한 타이밍 벨트 풀리를 최종 사용 부품으로 투입해 수천 개 부품을 처리. 3주 사용 후에도 기능 유지. 맞춤 피팅 공구는 며칠 안에 현장 투입. 부품당 출력 비용은 보유 3D프린터 가운데 가장 낮음</dd>
+          </dl>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+          <b>목차</b>
+          <ol>
+            <li><a href="#start">어떤 회사가 무엇을 만들고 있나요?</a></li>
+            <li><a href="#problem">사내 SLS가 없을 때 무엇이 발목을 잡았나요?</a></li>
+            <li><a href="#choice">왜 Fuse 1이었나요?</a></li>
+            <li><a href="#pulley">풀리 하나가 생산을 멈추지 않게 한 이유는?</a></li>
+            <li><a href="#fitting">피팅 공구는 어떻게 비용을 줄였나요?</a></li>
+            <li><a href="#effect">도입 비용은 무엇으로 회수하나요?</a></li>
+            <li><a href="#criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:56px;">
+    <div class="wrap">
+      <div class="article">
+        <div class="article-body">
+
+          <figure class="figure-photo">
+            <picture>
+              <source srcset="../assets/img/cases/case-05.webp" type="image/webp">
+              <img src="../assets/img/cases/case-05.jpg" alt="나일론으로 출력한 타이밍 벨트 풀리와 맞춤 피팅 공구가 놓인 트레이, 사내 SLS 3D프린터와 뒤편의 사출 성형기 (참고용 연출 이미지)" width="1600" height="900" loading="eager" fetchpriority="high">
+            </picture>
+            <figcaption>참고용 연출 이미지 (사출 공정 지그·치공구 예시) — 실제 Tessy Plastics의 생산 현장이나 실제 출력물 사진이 아니라, 사례 이해를 돕기 위해 만든 이미지입니다.</figcaption>
+          </figure>
+
+          <h2 id="start">어떤 회사가 무엇을 만들고 있나요?</h2>
+          <p><strong>Tessy Plastics</strong>는 의료, 제약, 진단, 소비재 산업에 공급하는 맞춤형 플라스틱 사출 성형 제품을 만드는 계약 제조사입니다. 제품 설계·개발부터 신속 프로토타이핑, 금형 설계·제작, 의료 자동화 설계·제작, 사출 성형까지 한 회사 안에서 처리합니다. 다시 말해 <strong>고객의 도면을 받아 금형을 만들고, 그 금형으로 부품을 찍어 내는 일이 본업</strong>인 회사입니다.</p>
+          <p>이런 회사의 작업장은 사출 성형기와 공압 배관, 금형이 빼곡합니다. 그런데 정작 그 현장을 돌리는 지그와 공구, 설비가 멈췄을 때 갈아 끼울 대체 부품은 대부분 사출로 만들기에는 수량이 너무 적습니다. Tessy의 엔지니어 <strong>브라이언 앤더슨(Brian Anderson)</strong>님과 팀은 바로 이 틈을 메우려고 <strong>회사 최초의 사내 나일론 파우더 프린터인 Fuse 1</strong>을 들였습니다.</p>
+          <p>원래 이 회사도 나일론 부품을 필요할 때마다 외부에 맡겨 왔습니다. 그런데 외주로는 해결되지 않는 문제가 있었고, 그 문제가 이 사례의 출발점입니다.</p>
+
+          <h2 id="problem">사내 SLS가 없을 때 무엇이 발목을 잡았나요?</h2>
+          <p>외주 SLS의 가장 큰 제약은 <strong>기회가 한 번뿐</strong>이라는 점입니다. 설계를 정리해 파일을 보내면 그대로 출력되어 <strong>몇 주 뒤에 결과물이 도착</strong>하고, 그 사이에 형상을 고칠 방법이 없습니다. 치수가 조금 어긋나거나 조립이 뻑뻑하면 처음부터 다시 설계하고 다시 기다려야 합니다.</p>
+          <p>사출 성형 현장에서는 이 대기가 곧 생산 중단으로 이어집니다. 고객이 프로토타이핑 도중 부품 설계를 크게 바꾸면 <strong>새 금형</strong>을 만들어야 하는데, 금형 제작 기간 동안 성형기를 세워 두거나 일정을 미뤄야 합니다. 설비가 고장 났을 때도 마찬가지입니다. 고기능 대체 부품이 도착할 때까지 기다리는 동안 라인이 멈춥니다.</p>
+          <p>현장의 작은 손실도 쌓입니다. 여러 기계에 달린 <strong>공압식 푸시 투 커넥트 피팅</strong>은 고무 튜브를 끼우고 빼는 과정에서 작업자가 스크루드라이버나 손가락으로 억지로 다루다 부품을 상하게 만듭니다. 피팅이 상하면 <strong>개당 20~30달러</strong>짜리 부품을 교체해야 합니다. 금액은 작아 보이지만, 손상이 반복되면 소모품비와 교체 시간이 함께 늘어납니다.</p>
+          <div class="note-box">정리하면 세 가지였습니다. <strong>금형을 기다리는 공백</strong>, <strong>외주로는 한 번에 끝나 버리는 설계 검증</strong>, <strong>현장 소모품 손상</strong>. 모두 "수량은 적은데 없으면 라인이 멈추는" 부품에서 생긴 문제입니다.</div>
+
+          <h2 id="choice">왜 Fuse 1이었나요?</h2>
+          <p>첫째 이유는 <strong>재료</strong>입니다. 나일론은 사출 성형 같은 기존 제조 방식으로 만든 부품과 유사한 기계적 특성을 가진, 검증된 고품질 열가소성 수지입니다. 사출 부품을 쓰던 자리에 대신 넣어도 된다고 판단할 수 있는 출발점이 여기에 있습니다.</p>
+          <p>둘째는 <strong>해상도와 강도의 균형</strong>입니다. 원문은 팀이 SLA, 폴리젯, FDM 프린터로는 풀 수 없던 문제를 Fuse 1로 해결하며 즉시 생산에 쓸 수 있는 기능성 시제품을 만들었다고 전합니다. 표면 정밀도가 필요한 부품, 서포트 없이 뽑아야 하는 형상, 반복 하중을 버텨야 하는 공구 — 한 가지 방식으로는 다 덮기 어려운 요구를 SLS가 메웠습니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"당면한 과제에 가장 적합한 솔루션을 얻을 수 있는 더 나은 기회를 얻었습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 브라이언 앤더슨(Brian Anderson), 원문 인터뷰</p>
+          </blockquote>
+          <p>셋째는 <strong>예산</strong>입니다. 일반적인 산업용 SLS 시스템은 약 <strong>20만 달러</strong> 수준인데, 원문은 Fuse 1이 그보다 훨씬 낮은 가격으로 공급되어 더 적고 현실적인 예산으로 운영하는 기업에도 투자 회수를 계산할 수 있게 설계된 프린터라고 설명합니다. 사출 성형 계약 제조사가 감당할 수 있는 범위 안에서 <strong>사내에 두는 선택</strong>이 가능해진 것입니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">외주 SLS</th><th scope="col">사내 Fuse 1</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>설계 검증</td><td>보낸 파일 그대로 1회 출력</td><td>며칠 안에 여러 번 출력·수정</td></tr>
+              <tr><td>피드백 속도</td><td>결과물이 몇 주 뒤 도착</td><td>출력 후 바로 치수·조립 확인</td></tr>
+              <tr><td>생산 공백</td><td>금형·부품이 올 때까지 대기</td><td>필요한 날 현장에서 사용</td></tr>
+              <tr><td>비용 구조</td><td>건별 외주 단가</td><td>부품당 비용은 보유 장비 중 최저(원문 기준)</td></tr>
+            </tbody>
+          </table>
+
+          <h2 id="pulley">풀리 하나가 생산을 멈추지 않게 한 이유는?</h2>
+          <p>가장 눈에 띄는 활용은 <strong>표준 타이밍 벨트 풀리</strong>입니다. 고객 요청으로 프로토타이핑을 진행하던 중 고객이 부품 설계를 크게 바꿨고, 새 형상 때문에 <strong>새 금형이 필요</strong>해졌습니다. 금형을 고치거나 새로 만드는 동안 고객 부품 생산이 밀리게 된 상황입니다.</p>
+          <p>Tessy는 기다리는 대신 움직였습니다. 새 금형 작업이 진행되는 동안 성형기에 쓸 <strong>새 풀리 시스템을 Fuse 1로 출력</strong>해 끼운 것입니다. 그리고 그 출력 풀리를 시험용 견본이 아니라 <strong>최종 사용 부품</strong>으로 써서, 금형이 완성될 때까지 생산을 세우는 대신 고객을 위해 <strong>수천 개의 부품</strong>을 빠르게 처리했습니다.</p>
+          <p>내구성도 함께 확인됐습니다. <strong>3주를 사용한 뒤에도 출력 풀리는 새것처럼 보였고, 계속 기능했습니다.</strong> 원문은 진공 공구 안쪽의 매우 섬세한 스플라인이 코어에서 성형 부품이 잘 빠지도록 잡아 주는 역할까지 출력 부품이 해냈다고 전합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"풀리의 정확성과 내구성이 인상적이었습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 브라이언 앤더슨(Brian Anderson), 원문 인터뷰</p>
+          </blockquote>
+          <p>여기서 중요한 것은 풀리가 금형을 대체했다는 뜻이 아니라는 점입니다. <strong>금형이 완성될 때까지의 공백을 출력 부품이 메웠고, 그 덕분에 고객 일정이 밀리지 않았습니다.</strong> 사출로는 수량이 맞지 않는 구간을 SLS가 이어받은 구조입니다.</p>
+
+          <h2 id="fitting">피팅 공구는 어떻게 비용을 줄였나요?</h2>
+          <p>두 번째는 <strong>맞춤 공구</strong>입니다. 현장 여러 기계에는 공압식 푸시 투 커넥트 피팅이 수십 개씩 달려 있습니다. 문제는 고무 튜브를 끼우고 빼는 일이 생각보다 까다롭다는 점입니다. 작업자가 스크루드라이버나 손가락으로 억지로 당기다 피팅을 상하게 만듭니다.</p>
+          <p>그래서 만들어진 것이 <strong>고무 튜브를 안전하게 탈착하는 전용 공구</strong>입니다. SLS 출력물의 강도 덕분에 이런 맞춤 공구를 <strong>며칠 안에 만들어 현장에서 바로</strong> 쓸 수 있었습니다. 원문은 브라이언님이 성형 현장의 복잡한 문제를 살피고 해결책을 만들어, 생산팀을 위해 여러 가지 피팅 공구를 출력했다고 설명합니다.</p>
+          <ul class="bullets">
+            <li><strong>손상 감소</strong> — 공구로 튜브를 쉽게 탈착해 피팅 부품 손상이 줄어듭니다.</li>
+            <li><strong>교체비 절감</strong> — 피팅이 상하면 개당 20~30달러. 공구를 만들어 손상 자체를 줄이면 이 지출이 반복되지 않습니다.</li>
+            <li><strong>부품당 비용</strong> — Fuse 1의 출력 단가가 낮아, 교체 부품을 사는 대신 공구를 만드는 편이 더 저렴하다고 원문은 정리합니다.</li>
+            <li><strong>현장 대응</strong> — 문제를 발견한 사람이 그 자리에서 형상을 정리해 며칠 안에 공구를 손에 쥡니다.</li>
+          </ul>
+          <p>같은 방식으로 출력한 품목은 피팅 공구만이 아닙니다. 원문은 <strong>대체용 팬 슈라우드 여러 세트, 토크 리미팅 스크루드라이버, 엔드 오브 암 툴, 나사산이 나 있는 블록</strong> 등을 예로 들며, "Fuse 1을 다양한 활용 범위에서 시험했다"고 전합니다. 기계가 멈췄을 때 급하게 만드는 대체 부품과, 평소에 조금씩 불편을 만들던 현장 도구가 같은 장비에서 나옵니다.</p>
+
+          <h2 id="effect">도입 비용은 무엇으로 회수하나요?</h2>
+          <p>Tessy가 투자 회수를 계산하는 기준은 <strong>생산 설비의 가동 중지 시간 감소</strong>입니다. 고성능 나일론으로 대체 부품을 바로 출력할 수 있다는 것은, 자칫 길어질 수 있는 생산 중단을 줄인다는 뜻입니다.</p>
+          <p>원문은 구체적인 예로, 대체 부품을 기다리는 동안 <strong>수백만 개의 COVID-19 검사 키트</strong>를 만들 수 있었다는 점을 듭니다. 라인이 서지 않아야 그만큼의 물량이 나오고, 그 차이가 장비 값을 정당화한다는 계산입니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>회사</td><td>미국 Tessy Plastics — 의료·제약·진단·소비재용 맞춤 사출 성형 계약 제조사</td></tr>
+              <tr><td>도입 장비</td><td>Formlabs Fuse 1, 사내 첫 나일론 파우더 프린터</td></tr>
+              <tr><td>출력 품목</td><td>타이밍 벨트 풀리, 공압 피팅 탈착 공구, 대체 팬 슈라우드, 토크 리미팅 스크루드라이버, 엔드 오브 암 툴, 나사산 블록</td></tr>
+              <tr><td>풀리 사용 결과</td><td>3주 사용 후에도 신품처럼 기능, 최종 사용 부품으로 수천 개 부품 생산</td></tr>
+              <tr><td>피팅 교체비</td><td>손상 시 개당 20~30달러 — 맞춤 공구로 손상 자체를 줄임</td></tr>
+              <tr><td>부품당 비용</td><td>보유 3D프린터 가운데 가장 낮음</td></tr>
+              <tr><td>투자 회수 기준</td><td>생산 설비 다운타임 감소, 대체 부품 대기 중에도 라인 가동</td></tr>
+              <tr><td>가격대</td><td>일반 산업용 SLS 약 20만 달러보다 크게 낮은 가격대</td></tr>
+            </tbody>
+          </table>
+          <p>브라이언님은 Fuse 1을 단기 회수 대상이 아니라 <strong>3년 단위로 보는 투자</strong>로 봅니다. 출력한 부품을 팔아서 돈을 버는 장비가 아니라, 도구와 제품 개발, 기능성 부품을 만드는 일을 도와주는 장비라는 설명입니다. 그럼에도 부품당 비용은 보유한 3D프린터 가운데 가장 낮게 나왔고, 원문은 앞서 Form 2를 특정 프로젝트에 두 대 들여 첫 달에 본전을 뽑았다는 경험도 함께 전합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"Fuse 1은 산업용 소화기와 같습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 브라이언 앤더슨(Brian Anderson), 원문 인터뷰</p>
+          </blockquote>
+
+          <h2 id="criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</h2>
+          <p>이 사례의 판단 기준은 사출 성형 회사만의 것이 아닙니다. 지그·검사구·치공구를 쓰는 제조 현장이라면 그대로 적용됩니다. 상담 전에 다음 다섯 가지를 정리해 두면 구성이 빠르게 좁혀집니다.</p>
+          <ol style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li><strong>지그·치공구 목록과 사용 빈도</strong> — 반복해서 만들거나 자주 깨지는 품목부터 사내 출력 대상으로 올립니다.</li>
+            <li><strong>부품이 받는 힘과 온도</strong> — 기존 금속·수지 지그가 견디던 조건을 기준으로 나일론 SLS가 맞는지 판단합니다.</li>
+            <li><strong>최대 치수</strong> — 손에 들 수 있는 크기인지, 성형기 부품처럼 긴 형상인지에 따라 장비 빌드 볼륨이 갈립니다.</li>
+            <li><strong>금형·외주 리드타임</strong> — 지금 몇 주를 기다리는지 알면 공백을 어디까지 줄일 수 있는지 계산됩니다.</li>
+            <li><strong>현장 소모품 교체비</strong> — 피팅처럼 자주 상하는 부품의 단가와 교체 빈도를 정리하면 절감액을 숫자로 볼 수 있습니다.</li>
+          </ol>
+          <div class="note-box">이 다섯 가지를 상담 신청서에 간단히 적어 주시면, 같은 용도의 사례를 기준으로 장비·소재·후처리 구성을 비교해 드립니다. 현재 쓰는 지그의 도면이나 사진, 깨진 부품의 사진이 있으면 더 정확합니다.</div>
+
+          <div class="article-cta">
+            <h2>금형과 외주를 기다리는 공백을 줄이고 싶으신가요?</h2>
+            <p>지그·치공구 목록과 사용 빈도, 부품이 받는 힘과 최대 치수를 알려 주시면 SLS 장비 구성과 소재, 후처리 조합을 견적과 함께 정리해 드립니다.</p>
+            <a class="btn btn-primary btn-lg" href="../#consult">도입 상담 신청</a>
+          </div>
+
+          <h2 id="faq">자주 묻는 질문</h2>
+          <div class="faq" style="margin-top:18px;">
+            <details>
+              <summary>지그나 치공구를 3D프린팅으로 만들면 강도가 충분한가요?</summary>
+              <div class="a"><p>이 사례에서는 나일론 SLS로 출력한 타이밍 벨트 풀리를 사출 성형기에 붙여 최종 사용 부품으로 썼고, 3주가 지나도 새것처럼 보이면서 기능을 유지했습니다. 원문은 나일론이 사출 성형으로 만든 부품과 유사한 기계적 특성을 가진 열가소성 수지라고 설명합니다. 다만 실제 하중과 온도, 마모 조건은 부품마다 다르므로, 기존 금속·수지 지그가 받던 힘을 기준으로 소재와 형상을 검토해야 합니다. 도면이나 사용 조건을 알려 주시면 같은 용도의 사례를 기준으로 비교해 드립니다.</p></div>
+            </details>
+            <details>
+              <summary>3D프린터가 사출 금형을 대체할 수 있나요?</summary>
+              <div class="a"><p>이 사례에서 Fuse 1은 금형을 대체한 장비가 아니라, 금형을 기다리는 공백과 현장의 자잘한 손실을 메우는 장비였습니다. 고객이 설계를 바꿔 새 금형이 필요해졌을 때 그 금형이 나올 때까지 생산을 멈추지 않도록 출력 풀리를 투입했고, 공압 피팅 보호 공구와 설비 대체 부품도 출력했습니다. 양산 수량이 많은 부품은 여전히 사출이 유리하고, 그 아래 구간과 공정 주변 도구를 3D프린팅으로 가져가는 구성이 현실적입니다.</p></div>
+            </details>
+            <details>
+              <summary>외주 SLS와 사내 SLS는 무엇이 다른가요?</summary>
+              <div class="a"><p>이 사례의 담당자는 외주 SLS가 설계를 한 번 보내면 출력 기회가 사실상 한 번뿐이고, 결과물이 몇 주 뒤에 도착해 수정할 여지가 없다고 설명합니다. 사내에 장비가 있으면 며칠 안에 여러 번 출력해 형상을 고쳐 가며 최적화할 수 있고, 현장에서 문제가 생긴 당일 대응도 가능합니다. 반복해서 출력하는 지그·공구라면 사내 보유가 유리해지는 지점이 여기에 있습니다.</p></div>
+            </details>
+            <details>
+              <summary>사례에 쓰인 Fuse 1은 지금도 살 수 있나요?</summary>
+              <div class="a"><p>Fuse 1은 이후 Fuse 1+ 30W로 라인업이 갱신되었습니다. Fuse 1+ 30W는 빌드 볼륨 165 x 165 x 300 mm(8.2 L), 30 W 파이버 레이저, 레이어 두께 110 µm 사양이고, 나일론 12를 비롯해 나일론 11·12 GF·11 CF·TPU 90A를 쓸 수 있습니다. 더 큰 지그나 긴 부품이 필요하면 330 x 330 x 565 mm 빌드의 Fuse X1을 검토합니다. 사출 라인 지그는 대부분 손에 들 수 있는 크기여서 Fuse 1+ 30W로 상당 부분을 커버할 수 있습니다.</p></div>
+            </details>
+            <details>
+              <summary>맞춤 공구 하나로 실제 얼마를 아낄 수 있나요?</summary>
+              <div class="a"><p>이 사례에서는 공압 푸시 투 커넥트 피팅이 손상되면 교체에 개당 20~30달러가 든다고 설명하고, 피팅 탈착용 맞춤 공구를 출력해 손상 자체를 줄였습니다. 원문은 Fuse 1의 부품당 비용이 낮아 교체 부품을 사는 대신 공구를 만드는 편이 더 저렴하다고 정리합니다. 다만 실제 절감액은 현장의 손상 빈도와 교체 주기에 따라 달라지므로, 손상이 잦은 부품과 교체 단가를 먼저 정리해 두면 계산이 쉬워집니다.</p></div>
+            </details>
+          </div>
+
+          <p class="source-note">이 페이지는 Formlabs 국내 파트너가 공개한 미국 Tessy Plastics의 Fuse 1 도입 사례(엘코퍼레이션 Applications)를 미래교역이 도입 검토 관점에서 새로 구성한 것입니다. 원문: <a href="https://www.lcorporation.co.kr/app_view.asp?idx=81&amp;t_name=BOARD3" target="_blank" rel="nofollow noopener">엘코퍼레이션 Applications — Fuse 1, 멈추지 않을 수 있는 원동력</a>. 본문의 수치와 인터뷰 인용은 원문에 공개된 내용을 사례 시점 기준으로 정리했으며, 원문 문장을 그대로 전재하지 않고 재구성했습니다. 장비 사양은 Formlabs 제조사 공개 사양 기준이고, 실제 구성과 견적은 상담에서 안내합니다. 사진은 원문에서 가져오지 않았습니다. 본문 상단 이미지는 같은 사례 구성(나일론 출력 지그·공구와 사출 성형 현장)을 보여 주기 위한 참고용 연출 이미지로, 실제 Tessy Plastics의 생산 현장이나 제작물 사진이 아닙니다.</p>
+
+          <nav class="pager" aria-label="사례 이동">
+            <a href="./">← 설치사례 목록</a>
+            <a href="case-04.html">이전 사례: 단종 차량 예비 부품 생산</a>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+              <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+        </a>
+        <p>Formlabs SLA·SLS 산업용 3D프린터와 전용 소재, 후처리 장비, 설치·교육, 기술지원을 제공합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>장비</h4>
+        <ul>
+          <li><a href="../#lineup">Form 4 / Form 4B</a></li>
+          <li><a href="../#lineup">Form 4L / Form 4BL</a></li>
+          <li><a href="../#lineup">Fuse 1+ 30W</a></li>
+          <li><a href="../#lineup">Fuse X1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="./">설치사례</a></li>
+          <li><a href="../#fields">도입 분야</a></li>
+          <li><a href="../#process">도입 절차</a></li>
+          <li><a href="../#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>문의</h4>
+        <ul>
+          <li><a class="footer-mail" href="mailto:info@3d-print.kr">info@3d-print.kr</a></li>
+          <li class="footer-contact">상담 : 미래교역 이정엽 부장 <a class="footer-tel" href="tel:010-9977-8599">010-9977-8599</a></li>
+          <li>상담 신청 폼으로 접수됩니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3D프린트(미래교역). All rights reserved.</span>
+      <span>본 사이트의 상담은 상담 신청 폼과 이메일, 전화로 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
