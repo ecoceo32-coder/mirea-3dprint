@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에일리언 제노모프의 손부터 아이언맨 슈트까지, 영화 소품을 3D프린팅으로 만드는 이유 | 설치사례 06</title>
+<meta name="description" content="할리우드 특수효과 스튜디오 레거시 이펙츠(Legacy Effects)가 Formlabs Fuse 1+ 30W와 TPU 90A 파우더로 영화 에일리언: 로물루스의 제노모프 손 부품을 출력한 사례. 유연한 애니매트로닉스 부품을 지지대 없이 한 통씩 뽑아 다음 날 바로 도색하는 제작 방식과, SLS와 MJF를 나눠 쓰는 현장의 기준을 정리했습니다.">
+<meta name="keywords" content="영화 소품 3D프린팅, 특수효과 3D프린터, 애니매트로닉스 제작, TPU 90A 파우더, Fuse 1+ 30W, SLS 유연 소재, 레거시 이펙츠, Legacy Effects, 소품 모형 제작, 지지대 없는 출력, 할리우드 소품, 3D프린터 설치사례, 미래교역">
+<meta name="author" content="3D프린트(미래교역)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1319">
+<link rel="canonical" href="https://3d-print.kr/cases/case-06.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3D프린트(미래교역)">
+<meta property="og:title" content="에일리언 제노모프의 손부터 아이언맨 슈트까지, 영화 소품을 3D프린팅으로 만드는 이유">
+<meta property="og:description" content="유연한 괴물의 손을 한 통씩 뽑아 다음 날 도색하는 현장. 할리우드 특수효과 스튜디오 레거시 이펙츠의 Fuse 1+ 30W·TPU 90A 사례입니다.">
+<meta property="og:url" content="https://3d-print.kr/cases/case-06.html">
+<meta property="og:image" content="https://3d-print.kr/assets/img/cases/case-06-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="유연 소재로 출력한 괴물 손 소품과 도색한 갑옷 판, 뒤편의 파우더 3D프린터 (참고용 연출 이미지)">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-16T07:30:00+09:00">
+<meta property="article:section" content="설치사례">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="에일리언 제노모프의 손부터 아이언맨 슈트까지, 영화 소품을 3D프린팅으로 만드는 이유">
+<meta name="twitter:description" content="레진도 FDM도 아닌 SLS를 고른 이유. 할리우드 특수효과 스튜디오가 유연한 소품을 뽑는 방식입니다.">
+<meta name="twitter:image" content="https://3d-print.kr/assets/img/cases/case-06-og.jpg">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3d-print.kr/cases/case-06.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://3d-print.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "설치사례", "item": "https://3d-print.kr/cases/" },
+        { "@type": "ListItem", "position": 3, "name": "레거시 이펙츠 영화 소품·애니매트로닉스", "item": "https://3d-print.kr/cases/case-06.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://3d-print.kr/cases/case-06.html#article",
+      "headline": "에일리언 제노모프의 손부터 아이언맨 슈트까지, 영화 소품을 3D프린팅으로 만드는 이유",
+      "description": "할리우드 특수효과 스튜디오 레거시 이펙츠(Legacy Effects)가 Formlabs Fuse 1+ 30W와 TPU 90A 파우더로 에일리언: 로물루스의 제노모프 손 부품을 제작하고, SLS와 MJF를 나눠 쓰며 영화 소품·애니매트로닉스를 만드는 엔터테인먼트 사례입니다.",
+      "image": "https://3d-print.kr/assets/img/cases/case-06-og.jpg",
+      "inLanguage": "ko-KR",
+      "articleSection": "설치사례",
+      "keywords": "영화 소품 3D프린팅, 특수효과, 애니매트로닉스, TPU 90A, Fuse 1+ 30W, SLS, MJF, 레거시 이펙츠",
+      "datePublished": "2026-12-16T07:30:00+09:00",
+      "dateModified": "2026-12-16T07:30:00+09:00",
+      "author": { "@id": "https://3d-print.kr/#organization" },
+      "publisher": { "@id": "https://3d-print.kr/#organization" },
+      "mainEntityOfPage": { "@id": "https://3d-print.kr/cases/case-06.html" },
+      "about": [
+        { "@type": "Thing", "name": "산업용 3D프린터" },
+        { "@type": "Thing", "name": "영화 소품·애니매트로닉스 제작" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3d-print.kr/cases/case-06.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "영화 소품 제작에는 어떤 3D프린팅 방식이 쓰이나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례의 스튜디오는 SLS와 MJF를 함께 씁니다. SLS는 분말을 레이저로 녹여 쌓기 때문에 지지대 없이도 복잡하고 유기적인 형상을 뽑을 수 있어, 손가락처럼 관절과 굴곡이 많은 부품에 맞습니다. MJF는 대형 부품을 한 번에 여러 개 출력하는 데 강점이 있어 갑옷이나 큰 소품에 씁니다. 여기에 표면 정밀도가 필요한 소형 부품은 레진(SLA)을, 단단한 목업은 FDM을 섞는 식으로 작업별로 방식을 나누는 것이 일반적입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "TPU 90A 파우더는 어떤 소재인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TPU 90A는 열가소성 폴리우레탄(TPU) 계열의 SLS 파우더로, 제품명의 90A는 쇼어 A 경도 90을 뜻합니다. 굳은 플라스틱과 고무의 중간 정도로, 휘고 눌리면서도 원래 형태로 돌아오는 유연성과 인성을 함께 가집니다. 이 사례에서는 이 소재로 괴물의 손 부품을 출력해 애니매트로닉스의 자연스러운 움직임과 강도를 동시에 만족시켰다고 전합니다. 같은 장비에서 나일론 계열 소재로 바꾸면 단단한 지그·부품 쪽으로 용도가 넓어집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "고무처럼 휘는 부품을 레진이나 FDM으로 만들면 안 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원문의 담당자는 FDM으로 작업하면 후처리가 많이 필요하고 TPU 필라멘트로 출력하기도 어렵다고 설명합니다. 소프트 레진은 출력할 때의 흡착력 때문에 부품 크기에 제한이 생길 수 있다고도 덧붙입니다. 반면 파우더 방식은 출력을 시작해 두면 다음 날 아침 통 하나에 부품이 가득 차 있고, 표면이 매끄러워 레이어 라인이 없어 바로 코팅이나 페인트 작업으로 넘어갈 수 있다는 것이 이 사례의 판단입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "애니매트로닉스용 출력물은 내구성이 충분한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 사례에서는 유연성과 내구성을 함께 갖춘 TPU 90A 파우더로 손 부품을 만들고, 촬영용 소품과 애니매트로닉스에 투입했다고 전합니다. 다만 실제 사용 조건은 부품마다 다릅니다. 반복해서 구부러지는 관절인지, 무게를 지탱하는 구조인지, 마찰이 걸리는 접촉부인지에 따라 형상과 두께, 후처리 방식이 달라지므로, 움직임의 범위와 걸리는 힘을 먼저 정리해 두는 것이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대형 소품도 3D프린터로 만들 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가능합니다. 이 사례처럼 큰 소품은 MJF 같은 대형 출력 방식으로 처리하거나, 파우더 장비를 여러 대 운용하며 파트를 나눠 뽑습니다. Formlabs 라인업에서는 빌드 볼륨 165 x 165 x 300 mm(8.2 L)의 Fuse 1+ 30W로 손·관절·소형 갑옷 조각을, 330 x 330 x 565 mm 빌드의 Fuse X1으로 더 큰 파트를 커버합니다. 실물 크기 전신 소품은 출력물을 나눠 조립하고 표면을 마감하는 방식이 일반적입니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="3D프린트(미래교역) 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+          <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#lineup">장비 라인업</a>
+      <a href="./" aria-current="page">설치사례</a>
+      <a href="../#fields">도입 분야</a>
+      <a href="../#process">도입 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="../#consult">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="drawer" id="mobile-nav">
+    <div class="wrap">
+      <ul>
+        <li><a href="../#lineup">장비 라인업</a></li>
+        <li><a href="./">설치사례</a></li>
+        <li><a href="../#fields">도입 분야</a></li>
+        <li><a href="../#process">도입 절차</a></li>
+        <li><a href="../#faq">자주 묻는 질문</a></li>
+        <li><a class="btn btn-primary" href="../#consult">상담 신청</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="article">
+        <nav class="crumbs" aria-label="현재 위치">
+          <a href="../">홈</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="./">설치사례</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">레거시 이펙츠 영화 소품 제작</span>
+        </nav>
+        <div class="article-head">
+          <span class="kicker">Case 06 · Entertainment · Props &amp; Animatronics</span>
+          <h1>에일리언 제노모프의 손부터<br>아이언맨 슈트까지,<br>영화 소품을 3D프린팅으로 만드는 이유</h1>
+          <div class="article-meta">
+            <span>3D프린트(미래교역)</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><time datetime="2026-12-16">2026년 12월 16일</time></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>읽는 시간 약 7분</span>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h2>한눈에 보기</h2>
+          <dl>
+            <dt>현장</dt>
+            <dd>미국 레거시 이펙츠(Legacy Effects) — 슈퍼히어로 갑옷, 외계 생명체, 대형 애니매트로닉스를 제작하는 할리우드 특수효과 스튜디오. 원문에 따르면 아이언맨 마크 III 갑옷을 3D프린팅으로 제작한 이래 계속 기술을 현장에 붙여 옴</dd>
+            <dt>과제</dt>
+            <dd>괴물의 손처럼 굴곡이 많고 실제로 구부러져야 하는 부품을, 촬영 일정 안에 여러 개 만들어 도색까지 끝내야 함. 기존에는 금형 제작·주조·후처리를 거쳐야 했고, FDM은 후처리가 많고 TPU 필라멘트가 까다로움. 소프트 레진은 흡착력 때문에 부품 크기에 제한</dd>
+            <dt>장비</dt>
+            <dd>Formlabs Fuse 1+ 30W (SLS) + TPU 90A 파우더 — 큰 소품과 갑옷은 MJF와 나눠서 운용</dd>
+            <dt>결과</dt>
+            <dd>제노모프 손 부품을 유연 소재로 출력해 애니매트로닉스의 움직임과 강도를 함께 확보. 월 10~16 kg의 TPU 출력물을 생산하며 제작 기간 단축. 출력물 표면이 매끄러워 레이어 라인 없이 바로 코팅·페인트 가능</dd>
+          </dl>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+          <b>목차</b>
+          <ol>
+            <li><a href="#start">어떤 회사가 무엇을 만들고 있나요?</a></li>
+            <li><a href="#problem">소품 제작에서 무엇이 발목을 잡았나요?</a></li>
+            <li><a href="#choice">왜 TPU 90A 파우더였나요?</a></li>
+            <li><a href="#hand">제노모프의 손은 어떻게 만들어졌나요?</a></li>
+            <li><a href="#split">SLS와 MJF는 어떻게 나눠 쓰나요?</a></li>
+            <li><a href="#effect">도입 효과는 어떻게 확인되나요?</a></li>
+            <li><a href="#criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:56px;">
+    <div class="wrap">
+      <div class="article">
+        <div class="article-body">
+
+          <figure class="figure-photo">
+            <picture>
+              <source srcset="../assets/img/cases/case-06.webp" type="image/webp">
+              <img src="../assets/img/cases/case-06.jpg" alt="유연 소재로 출력한 괴물 손 소품과 도색한 갑옷 판, 뒤편의 파우더 3D프린터와 파우더 트레이 (참고용 연출 이미지)" width="1600" height="900" loading="eager" fetchpriority="high">
+            </picture>
+            <figcaption>참고용 연출 이미지 (영화 소품·애니매트로닉스 제작 예시) — 실제 레거시 이펙츠의 작업실이나 실제 제작물 사진이 아니라, 사례 이해를 돕기 위해 만든 이미지입니다.</figcaption>
+          </figure>
+
+          <h2 id="start">어떤 회사가 무엇을 만들고 있나요?</h2>
+          <p><strong>레거시 이펙츠(Legacy Effects)</strong>는 할리우드 특수효과 제작을 이끄는 스튜디오입니다. 슈퍼히어로의 갑옷, 외계 생명체, 대형 <strong>애니매트로닉스(Animatronics)</strong>처럼 화면에서 움직이고 반응해야 하는 실물을 만들어 왔습니다. 관객이 보는 것은 완성된 캐릭터지만, 현장에서는 그 캐릭터가 <strong>배우가 입고, 들고, 움직일 수 있는 물건</strong>이어야 합니다.</p>
+          <p>이 회사는 일찍부터 3D프린팅을 제작 공정에 넣었습니다. 원문은 <strong>아이언맨 마크 III의 갑옷이 할리우드 역사상 최초로 3D프린팅으로 제작된 슈트</strong>였다고 소개하고, 이후에도 새 작품마다 최신 장비를 붙여 왔다고 전합니다. 영화 <strong>에일리언: 로물루스(Alien: Romulus)</strong>의 제노모프(Xenomorph)도 그 연장선에서 만들어졌습니다.</p>
+          <p>이 사례의 3D Lab 매니저는 <strong>새뮤얼 맥브라이드(Samuel McBride)</strong>입니다. 그가 말하는 현장의 기준은 화려한 출력 결과가 아니라, <strong>촬영 일정 안에 필요한 수량을 안정적으로 뽑아 도색까지 넘기는 일</strong>입니다.</p>
+
+          <h2 id="problem">소품 제작에서 무엇이 발목을 잡았나요?</h2>
+          <p>전통적인 소품 제작은 단계가 많습니다. 조형을 깎고, <strong>금형을 만들고, 주조하고, 후처리</strong>하는 과정을 거칩니다. 형상을 하나 바꾸려면 이 단계를 다시 밟아야 하고, 촬영 일정은 그만큼 밀립니다.</p>
+          <p>문제는 소품의 성격에 있습니다. 영화 속 생물의 손은 사람 손과 구조가 비슷하지만 <strong>손가락마다 마디가 있고 굽은 각도가 제각각</strong>입니다. 표면에는 주름과 비늘이 겹칩니다. 이런 형상은 금형으로 뽑는 순간 <strong>빼내는 방향</strong>이 걸림돌이 되고, 조형사가 손으로 깎는 방식은 같은 부품을 여러 개 만들 때 시간이 그대로 반복됩니다.</p>
+          <p>소재도 걸림돌이었습니다. 괴물의 손은 화면에서 <strong>구부러지고 눌려야</strong> 하므로 단단한 플라스틱으로는 안 됩니다. 그렇다고 아무 유연 소재나 쓸 수 있는 것도 아닙니다. 원문의 담당자는 <strong>FDM은 후처리가 많이 필요하고 TPU 필라멘트로 출력하기도 어렵다</strong>고 말하고, <strong>소프트 레진은 출력할 때의 흡착력 때문에 부품 크기에 제한이 생긴다</strong>고 설명합니다. 유연하면서, 크기 제약이 적고, 표면이 도색을 받아 줄 소재가 필요했던 것입니다.</p>
+          <div class="note-box">정리하면 세 가지였습니다. <strong>여러 개를 같은 품질로 뽑아야 하는 반복성</strong>, <strong>굽고 겹치는 유기적 형상</strong>, <strong>구부러지면서 도색도 되는 소재</strong>. 영화 소품은 이 세 조건을 동시에 만족해야 촬영에 들어갈 수 있습니다.</div>
+
+          <h2 id="choice">왜 TPU 90A 파우더였나요?</h2>
+          <p><strong>TPU 90A</strong>는 열가소성 폴리우레탄 계열의 SLS 파우더입니다. 제품명의 90A는 <strong>쇼어 A 경도 90</strong>을 뜻하는 표기로, 굳은 플라스틱과 고무의 중간쯤에서 휘고 눌리되 원형으로 돌아오는 성질을 가집니다. 이 사례에서는 제노모프의 <strong>손 부품</strong>을 이 소재로 출력해, 애니매트로닉스의 자연스러운 움직임과 강도를 동시에 만족시켰다고 전합니다.</p>
+          <p>두 번째 이유는 <strong>파우더 방식의 형상 자유도</strong>입니다. SLS는 분말층을 레이저로 녹여 쌓기 때문에 <strong>지지대를 세우지 않고도</strong> 겹치고 굽은 형상을 뽑을 수 있습니다. 손가락처럼 안쪽으로 말린 부품, 표면에 주름이 파인 부품은 지지대를 떼어 내는 후처리 자체가 골칫거리인데, 이 과정이 줄어듭니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"FDM 방식으로 작업하면 후처리가 많이 필요하고, TPU 필라멘트로 작업하기도 어렵습니다. 소프트 레진 방식은 출력할 때 흡착력 때문에 부품 크기에 제한이 생길 수 있습니다. 하지만 Fuse를 사용하면 다릅니다. 그냥 출력을 시작하면 다음 날 아침에는 TPU 부품이 한 통 가득 완성되어 있습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 새뮤얼 맥브라이드(Samuel McBride), 3D Lab Manager, Legacy Effects (원문 인터뷰)</p>
+          </blockquote>
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">FDM</th><th scope="col">소프트 레진(SLA)</th><th scope="col">TPU 90A · Fuse 1+ 30W(SLS)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>후처리</td><td>지지대 제거·샌딩 등 손이 많이 감</td><td>세척·경화 필요, 흡착력으로 크기 제약</td><td>파우더 회수 후 간단한 마감, 다음 날 바로 사용</td></tr>
+              <tr><td>형상</td><td>지지대가 필요한 구간 발생</td><td>정밀하지만 큰 형상은 부담</td><td>지지대 없이 겹치고 굽은 형상</td></tr>
+              <tr><td>물성</td><td>필라멘트 종류에 따라 편차</td><td>유연 레진은 인열·시간 경과에 취약</td><td>유연성과 인성을 함께 갖춘 파우더</td></tr>
+              <tr><td>표면</td><td>레이어 라인 남음</td><td>매끄러움</td><td>레이어 라인 없이 매끄러워 바로 도색 가능</td></tr>
+            </tbody>
+          </table>
+          <p>세 번째는 <strong>현장의 손이 덜 가는 구조</strong>입니다. 담당자는 Fuse의 작업 흐름이 직관적이고, 슬라이서 기능이 단순하며 자동화된 부분이 많아 사용자 부담이 크게 줄었다고 말합니다. 소품 제작은 한 사람이 여러 장비를 오가며 일하는 현장이라, <strong>장비가 알아서 해 주는 범위가 넓다</strong>는 점이 일정 관리에 직접 영향을 줍니다.</p>
+
+          <h2 id="hand">제노모프의 손은 어떻게 만들어졌나요?</h2>
+          <p>영화 <strong>에일리언: 로물루스</strong>는 고전 공포 영화 에일리언 시리즈의 최신작으로, 외계 생명체 <strong>제노모프</strong>가 다시 등장합니다. 레거시 이펙츠는 이 생물을 실물로 구현하기 위해 <strong>SLS와 MJF를 함께</strong> 활용했습니다. 그리고 그중 <strong>손 부품</strong>을 Formlabs <strong>Fuse 1+ 30W</strong>와 <strong>TPU 90A 파우더</strong>로 출력했습니다.</p>
+          <p>손은 이 생물에서 가장 까다로운 부위입니다. 화면에서 <strong>쥐고, 뻗고, 긁는 동작</strong>이 모두 손에서 나오고, 관객의 시선도 손끝에 머뭅니다. 그래서 손가락 마디가 실제로 움직여야 하고, 표면은 촬영 조명 아래에서 주름과 윤곽이 살아 있어야 합니다. 유연 소재로 뽑은 부품이 <strong>애니매트로닉스의 움직임과 강도를 함께</strong> 만족시켰다는 것이 이 사례의 핵심입니다.</p>
+          <p>도색 공정도 짧아졌습니다. 담당자는 출력물 표면이 매끄럽고 레이어 라인이 없어 <strong>바로 코팅하거나 페인트 작업을 할 수 있을 정도</strong>라고 설명합니다. 소품 제작에서 사포질과 서페이서 작업은 시간이 가장 많이 드는 구간 중 하나입니다. 그 구간이 줄면 같은 인력으로 <strong>더 많은 소품을 촬영일에 맞춰</strong> 준비할 수 있습니다.</p>
+
+          <h2 id="split">SLS와 MJF는 어떻게 나눠 쓰나요?</h2>
+          <p>이 사례에서 두 기술은 경쟁 관계가 아니라 <strong>역할 분담</strong>입니다. 원문은 레거시 이펙츠가 MJF를 <strong>큰 부품과 갑옷 같은 대형 소품</strong>에, SLS를 <strong>손처럼 복잡한 유기적 형상</strong>에 쓴다고 정리합니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">SLS (Fuse 1+ 30W)</th><th scope="col">MJF</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>원리</td><td>분말층을 레이저로 용융해 쌓기</td><td>분말에 액체를 뿌린 뒤 열로 융합</td></tr>
+              <tr><td>강점</td><td>지지대 없이 복잡한 유기적 형상, 유연 소재</td><td>대형 부품, 한 번에 여러 개, 높은 디테일과 내구성</td></tr>
+              <tr><td>이 사례의 쓰임</td><td>제노모프 손 부품(TPU 90A)</td><td>제노모프의 큰 부품, 갑옷 같은 대형 소품</td></tr>
+              <tr><td>규모</td><td>빌드 165 x 165 x 300 mm(8.2 L)</td><td>장비에 따라 대형 빌드 운영</td></tr>
+            </tbody>
+          </table>
+          <p>실제 작업에서는 <strong>부품의 성격</strong>이 기준이 됩니다. 손가락처럼 작고 굽은 부품은 파우더 장비에 여러 개를 채워 한 번에 뽑고, 갑옷 판처럼 크고 평평한 파트는 대형 출력으로 넘깁니다. 이렇게 나누면 장비 한 대에 모든 부품을 몰아넣어 일정이 막히는 일을 줄일 수 있습니다.</p>
+
+          <h2 id="effect">도입 효과는 어떻게 확인되나요?</h2>
+          <p>가장 직접적인 지표는 <strong>월 출력량</strong>입니다. 원문은 레거시 이펙츠가 <strong>매달 10~16 kg의 TPU 출력물</strong>을 생산하며 제작 시간을 줄이고 품질을 높였다고 전합니다. 소품 한두 개를 만드는 수준이 아니라, 여러 작품의 부품을 상시로 뽑는 규모입니다.</p>
+          <p>두 번째는 <strong>공정 단계의 축소</strong>입니다. 원문은 과거에 금형 제작, 주조, 후처리를 거쳐야 했던 작업을 SLS 출력으로 단축할 수 있다고 설명합니다. 같은 형상을 여러 개 만들 때 조형·금형 단계를 반복하지 않아도 되니, <strong>수량이 늘어날수록 차이가 커집니다</strong>.</p>
+          <p>세 번째는 <strong>운용 부담</strong>입니다. 이 스튜디오는 여러 3D프린팅 장비를 보유하고 있지만, Fuse 1+ 30W의 <strong>간단한 유지보수와 직관적인 인터페이스</strong>에 만족감을 보인다고 원문은 전합니다. 촬영 일정은 장비 정비 시간까지 계산에 넣어야 하므로, 관리가 단순한 장비는 그 자체로 일정 리스크를 줄입니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>회사</td><td>미국 레거시 이펙츠(Legacy Effects) — 할리우드 특수효과 스튜디오</td></tr>
+              <tr><td>대표 작업</td><td>아이언맨 마크 III 슈트(원문 기준 할리우드 최초 3D프린팅 슈트), 에일리언: 로물루스 제노모프</td></tr>
+              <tr><td>도입 장비</td><td>Formlabs Fuse 1+ 30W, TPU 90A 파우더</td></tr>
+              <tr><td>출력 품목</td><td>제노모프의 손 부품, 애니매트로닉스용 유연 파트</td></tr>
+              <tr><td>월 출력량</td><td>TPU 출력물 10~16 kg</td></tr>
+              <tr><td>기술 분담</td><td>SLS — 복잡한 유기적 형상·유연 부품 / MJF — 대형 부품·갑옷</td></tr>
+              <tr><td>표면</td><td>레이어 라인 없이 매끄러워 바로 코팅·페인트 가능</td></tr>
+              <tr><td>운용</td><td>유지보수 간단, 직관적 UI, 슬라이서 자동화</td></tr>
+            </tbody>
+          </table>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"Fuse는 정말 훌륭한 워크플로우를 갖추고 있습니다. 명확한 안내와 간단한 슬라이서 기능 덕분에 작업이 수월하고, 많은 부분이 자동화되어 있어 사용자 부담을 크게 줄여줍니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 새뮤얼 맥브라이드(Samuel McBride), 3D Lab Manager, Legacy Effects (원문 인터뷰)</p>
+          </blockquote>
+
+          <h2 id="criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</h2>
+          <p>이 사례의 판단 기준은 영화 스튜디오만의 것이 아닙니다. 유연한 부품, 복잡한 형상, 소량 반복 생산이 필요한 현장이라면 그대로 적용됩니다. 상담 전에 다음 다섯 가지를 정리해 두면 구성이 빠르게 좁혀집니다.</p>
+          <ol style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li><strong>부품이 움직이는 방식</strong> — 구부러지는 관절인지, 눌리는 패드인지, 고정된 외장인지에 따라 소재와 두께가 갈립니다.</li>
+            <li><strong>한 번에 필요한 수량과 반복 횟수</strong> — 같은 부품을 몇 개씩, 얼마나 자주 뽑는지가 빌드 볼륨과 장비 대수를 정합니다.</li>
+            <li><strong>최대 치수</strong> — 손·관절처럼 작은 부품은 Fuse 1+ 30W, 큰 판형 파트는 Fuse X1(330 x 330 x 565 mm)로 나눕니다.</li>
+            <li><strong>후처리와 도색 조건</strong> — 코팅·페인트를 바로 올릴지, 표면 처리를 따로 할지에 따라 마감 장비 구성이 달라집니다.</li>
+            <li><strong>납기</strong> — 촬영일이나 전시일이 정해져 있다면 역산해서 출력·후처리 일정을 잡아야 합니다.</li>
+          </ol>
+          <div class="note-box">이 다섯 가지를 상담 신청서에 간단히 적어 주시면, 같은 용도의 사례를 기준으로 장비·소재·후처리 구성을 비교해 드립니다. 지금 쓰는 부품의 사진이나 도면, 움직여야 하는 범위가 적힌 자료가 있으면 더 정확합니다.</div>
+
+          <div class="article-cta">
+            <h2>유연하면서 도색까지 되는 소품 부품이 필요하신가요?</h2>
+            <p>부품이 움직이는 방식과 필요한 수량, 최대 치수를 알려 주시면 SLS 장비 구성과 TPU·나일론 소재, 후처리 조합을 견적과 함께 정리해 드립니다.</p>
+            <a class="btn btn-primary btn-lg" href="../#consult">도입 상담 신청</a>
+          </div>
+
+          <h2 id="faq">자주 묻는 질문</h2>
+          <div class="faq" style="margin-top:18px;">
+            <details>
+              <summary>영화 소품 제작에는 어떤 3D프린팅 방식이 쓰이나요?</summary>
+              <div class="a"><p>이 사례의 스튜디오는 SLS와 MJF를 함께 씁니다. SLS는 분말을 레이저로 녹여 쌓기 때문에 지지대 없이도 복잡하고 유기적인 형상을 뽑을 수 있어, 손가락처럼 관절과 굴곡이 많은 부품에 맞습니다. MJF는 대형 부품을 한 번에 여러 개 출력하는 데 강점이 있어 갑옷이나 큰 소품에 씁니다. 여기에 표면 정밀도가 필요한 소형 부품은 레진(SLA)을, 단단한 목업은 FDM을 섞는 식으로 작업별로 방식을 나누는 것이 일반적입니다.</p></div>
+            </details>
+            <details>
+              <summary>TPU 90A 파우더는 어떤 소재인가요?</summary>
+              <div class="a"><p>TPU 90A는 열가소성 폴리우레탄(TPU) 계열의 SLS 파우더로, 제품명의 90A는 쇼어 A 경도 90을 뜻합니다. 굳은 플라스틱과 고무의 중간 정도로, 휘고 눌리면서도 원래 형태로 돌아오는 유연성과 인성을 함께 가집니다. 이 사례에서는 이 소재로 괴물의 손 부품을 출력해 애니매트로닉스의 자연스러운 움직임과 강도를 동시에 만족시켰다고 전합니다. 같은 장비에서 나일론 계열 소재로 바꾸면 단단한 지그·부품 쪽으로 용도가 넓어집니다.</p></div>
+            </details>
+            <details>
+              <summary>고무처럼 휘는 부품을 레진이나 FDM으로 만들면 안 되나요?</summary>
+              <div class="a"><p>원문의 담당자는 FDM으로 작업하면 후처리가 많이 필요하고 TPU 필라멘트로 출력하기도 어렵다고 설명합니다. 소프트 레진은 출력할 때의 흡착력 때문에 부품 크기에 제한이 생길 수 있다고도 덧붙입니다. 반면 파우더 방식은 출력을 시작해 두면 다음 날 아침 통 하나에 부품이 가득 차 있고, 표면이 매끄러워 레이어 라인이 없어 바로 코팅이나 페인트 작업으로 넘어갈 수 있다는 것이 이 사례의 판단입니다.</p></div>
+            </details>
+            <details>
+              <summary>애니매트로닉스용 출력물은 내구성이 충분한가요?</summary>
+              <div class="a"><p>이 사례에서는 유연성과 내구성을 함께 갖춘 TPU 90A 파우더로 손 부품을 만들고, 촬영용 소품과 애니매트로닉스에 투입했다고 전합니다. 다만 실제 사용 조건은 부품마다 다릅니다. 반복해서 구부러지는 관절인지, 무게를 지탱하는 구조인지, 마찰이 걸리는 접촉부인지에 따라 형상과 두께, 후처리 방식이 달라지므로, 움직임의 범위와 걸리는 힘을 먼저 정리해 두는 것이 좋습니다.</p></div>
+            </details>
+            <details>
+              <summary>대형 소품도 3D프린터로 만들 수 있나요?</summary>
+              <div class="a"><p>가능합니다. 이 사례처럼 큰 소품은 MJF 같은 대형 출력 방식으로 처리하거나, 파우더 장비를 여러 대 운용하며 파트를 나눠 뽑습니다. Formlabs 라인업에서는 빌드 볼륨 165 x 165 x 300 mm(8.2 L)의 Fuse 1+ 30W로 손·관절·소형 갑옷 조각을, 330 x 330 x 565 mm 빌드의 Fuse X1으로 더 큰 파트를 커버합니다. 실물 크기 전신 소품은 출력물을 나눠 조립하고 표면을 마감하는 방식이 일반적입니다.</p></div>
+            </details>
+          </div>
+
+          <p class="source-note">이 페이지는 Formlabs 국내 파트너가 공개한 미국 레거시 이펙츠(Legacy Effects)의 Formlabs 도입 사례(엘코퍼레이션 Applications)를 미래교역이 도입 검토 관점에서 새로 구성한 것입니다. 원문: <a href="https://www.lcorporation.co.kr/app_view.asp?idx=1104&amp;t_name=BOARD3" target="_blank" rel="nofollow noopener">엘코퍼레이션 Applications — Formlabs × Legacy Effects</a>. 본문의 수치와 인터뷰 인용은 원문에 공개된 내용을 사례 시점 기준으로 정리했으며, 원문 문장을 그대로 전재하지 않고 재구성했습니다. 장비 사양은 Formlabs 제조사 공개 사양 기준이고, 실제 구성과 견적은 상담에서 안내합니다. 사진은 원문에서 가져오지 않았습니다. 본문 상단 이미지는 같은 사례 구성(유연 소재 소품과 파우더 방식 출력 현장)을 보여 주기 위한 참고용 연출 이미지로, 실제 레거시 이펙츠의 작업실이나 제작물 사진이 아닙니다.</p>
+
+          <nav class="pager" aria-label="사례 이동">
+            <a href="./">← 설치사례 목록</a>
+            <a href="case-05.html">이전 사례: 사출 공정 지그·치공구</a>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+              <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+        </a>
+        <p>Formlabs SLA·SLS 산업용 3D프린터와 전용 소재, 후처리 장비, 설치·교육, 기술지원을 제공합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>장비</h4>
+        <ul>
+          <li><a href="../#lineup">Form 4 / Form 4B</a></li>
+          <li><a href="../#lineup">Form 4L / Form 4BL</a></li>
+          <li><a href="../#lineup">Fuse 1+ 30W</a></li>
+          <li><a href="../#lineup">Fuse X1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="./">설치사례</a></li>
+          <li><a href="../#fields">도입 분야</a></li>
+          <li><a href="../#process">도입 절차</a></li>
+          <li><a href="../#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>문의</h4>
+        <ul>
+          <li><a class="footer-mail" href="mailto:info@3d-print.kr">info@3d-print.kr</a></li>
+          <li class="footer-contact">상담 : 미래교역 이정엽 부장 <a class="footer-tel" href="tel:010-9977-8599">010-9977-8599</a></li>
+          <li>상담 신청 폼으로 접수됩니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3D프린트(미래교역). All rights reserved.</span>
+      <span>본 사이트의 상담은 상담 신청 폼과 이메일, 전화로 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
