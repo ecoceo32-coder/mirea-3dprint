@@ -30,6 +30,15 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/favicon.svg">
 <link rel="stylesheet" href="assets/css/style.css">
+<style>
+  /* 세로로 긴 펠릿 압출기 사진이 카드 안에서 작아 보이지 않도록 이 페이지에서만 미디어 높이를 키운다 */
+  .eq-grid .eq-media { height: 300px; }
+  .eq-grid .eq-media img { max-height: 264px; }
+  @media (max-width: 640px) {
+    .eq-grid .eq-media { height: 240px; }
+    .eq-grid .eq-media img { max-height: 206px; }
+  }
+</style>
 
 <script type="application/ld+json">
 {
