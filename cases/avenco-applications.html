@@ -31,6 +31,13 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/favicon.svg">
 <link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  /* 좁은 화면에서 가로로 긴 비교표는 표 안에서만 좀우로 넘긴다. 넘기는 방법을 알려 좌우 화살표가 없는 기기에서도 읽을 수 있게 한다 */
+  .table-hint { display: none; }
+  @media (max-width: 640px) {
+    .table-hint { display: block; margin: 14px 0 -2px; font-size: 13px; color: var(--muted); }
+  }
+</style>
 
 <script type="application/ld+json">
 {
@@ -303,6 +310,7 @@
 
           <h2 id="compare">세 모델은 무엇이 다른가요?</h2>
           <p>같은 AVEX 계열이지만 적합 품목이 갈리는 이유는 <strong>생산량, 토크, 노즐, 소재 공급 방식</strong> 네 가지입니다. 아래 표는 모델별 비교입니다.</p>
+          <p class="table-hint">표는 좌우로 넘겨서 볼 수 있습니다.</p>
           <table>
             <thead>
               <tr><th scope="col">구분</th><th scope="col">AVEX 15</th><th scope="col">AVEX 20</th><th scope="col">AVEX 32</th></tr>
@@ -329,6 +337,7 @@
 
           <h2 id="industries">산업별로 어떤 모델이 맞나요?</h2>
           <p>AVEX 시리즈 브로슈어는 산업별 적용 분야를 구체적으로 적고 있습니다. 여기에 모델 기준(부품 크기는 플랫폼, 생산량은 압출기)을 얹으면 산업별로 어떤 모델이 기본값인지 정리됩니다.</p>
+          <p class="table-hint">표는 좌우로 넘겨서 볼 수 있습니다.</p>
           <table>
             <thead>
               <tr><th scope="col">산업</th><th scope="col">무엇을 만드나 (브로슈어 기준)</th><th scope="col">맞는 모델</th><th scope="col">주로 쓰는 소재</th></tr>
