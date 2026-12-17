@@ -177,11 +177,18 @@ ul { margin: 0; padding: 0; list-style: none; }
   transition: color .15s ease, border-color .15s ease;
 }
 .nav a:hover { color: var(--ink); border-bottom-color: var(--brand); }
+.nav a { white-space: nowrap; }
 @media (max-width: 1120px) and (min-width: 961px) {
-  .header-inner { gap: 18px; }
-  .nav { gap: 14px; }
+  .header-inner { gap: 16px; }
+  .nav { gap: 13px; }
   .nav a { font-size: 13.5px; }
   .header-cta { padding: 11px 16px; font-size: 14px; }
+}
+@media (max-width: 1000px) and (min-width: 961px) {
+  .header-inner { gap: 12px; }
+  .nav { gap: 10px; }
+  .nav a { font-size: 13px; }
+  .header-cta { padding: 10px 13px; font-size: 13.5px; }
 }
 .header-cta { padding: 12px 20px; font-size: 15px; border-radius: 10px; }
 .nav-toggle {
