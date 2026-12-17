@@ -162,6 +162,13 @@
     var emailCopy = form.querySelector('input[name="email"]');
     if (emailCopy) emailCopy.value = email;
 
+    // +82 처럼 '+'로 시작하는 번호는 구글 시트가 수식으로 읽어 #ERROR! 가 되므로
+    // 작은따옴표를 앞에 붙여 텍스트로 저장되게 한다(시트에는 +82... 로 보임).
+    var phoneEl = form.querySelector('[name="전화번호"]');
+    if (phoneEl && phoneEl.value.charAt(0) === '+') {
+      phoneEl.value = "'" + phoneEl.value;
+    }
+
     e.preventDefault();
     setStatus("", "");
     submitByAjax();
