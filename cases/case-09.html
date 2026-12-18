@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>패키지 금형 12주 대신 3D프린팅 금형으로 2주 만에 200개를 뽑는 이유 | 설치사례 09</title>
+<meta name="description" content="영국 유니레버(Unilever)와 포장재 파트너 세리오플라스트(Serioplast)가 Formlabs Form 3L과 Rigid 10K Resin으로 보틀 블로우 성형 금형을 3D프린팅한 사례. 리드 타임 최대 70% 단축, 툴링 비용 최대 90% 절감, 2주 만에 200개 파일럿 제품을 생산하고 표준 금형 하나에 12주 기다리던 일정을 5개 디자인 병행으로 바꾼 과정을 정리했습니다.">
+<meta name="keywords" content="소비재 패키징, 패키지 시제품, 블로우 성형 금형, 유니레버, Unilever, 세리오플라스트, Serioplast, Form 3L, Rigid 10K Resin, SLA 3D프린터, 산업용 레진, 3D프린팅 금형, 툴링 비용 절감, 패키지 개발, 3D프린터 설치사례, 미래교역">
+<meta name="author" content="3D프린트(미래교역)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1319">
+<link rel="canonical" href="https://3d-print.kr/cases/case-09.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3D프린트(미래교역)">
+<meta property="og:title" content="패키지 금형 12주 대신 3D프린팅 금형으로 2주 만에 200개를 뽑는 이유">
+<meta property="og:description" content="190개국에서 34억 명이 쓰는 유니레버의 패키지. Form 3L과 Rigid 10K Resin으로 보틀 블로우 성형 금형을 출력해 리드 타임 70%, 툴링 비용 90%를 줄였습니다.">
+<meta property="og:url" content="https://3d-print.kr/cases/case-09.html">
+<meta property="og:image" content="https://3d-print.kr/assets/img/cases/case-09-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="레진 3D프린터 빌드 플레이트에 올라간 보틀 블로우 성형용 금형 두 조각과 작업대 위의 무지 흰색 보틀 시제품, 캘리퍼스 (참고용 연출 이미지)">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-19T07:30:00+09:00">
+<meta property="article:section" content="설치사례">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="패키지 금형 12주 대신 3D프린팅 금형으로 2주 만에 200개를 뽑는 이유">
+<meta name="twitter:description" content="Form 3L과 Rigid 10K Resin으로 블로우 성형 금형을 출력해 리드 타임 최대 70%, 툴링 비용 최대 90% 절감. 2주 만에 파일럿 200개.">
+<meta name="twitter:image" content="https://3d-print.kr/assets/img/cases/case-09-og.jpg">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3d-print.kr/cases/case-09.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://3d-print.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "설치사례", "item": "https://3d-print.kr/cases/" },
+        { "@type": "ListItem", "position": 3, "name": "유니레버 패키징 3D프린팅 금형", "item": "https://3d-print.kr/cases/case-09.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://3d-print.kr/cases/case-09.html#article",
+      "headline": "패키지 금형 12주 대신 3D프린팅 금형으로 2주 만에 200개를 뽑는 이유",
+      "description": "영국 유니레버(Unilever)와 포장재 파트너 세리오플라스트(Serioplast)가 Formlabs Form 3L과 Rigid 10K Resin으로 보틀 블로우 성형 금형을 3D프린팅해 리드 타임을 최대 70%, 툴링 비용을 최대 90% 줄이고 2주 만에 200개 파일럿 제품을 생산한 사례입니다.",
+      "image": "https://3d-print.kr/assets/img/cases/case-09-og.jpg",
+      "inLanguage": "ko-KR",
+      "articleSection": "설치사례",
+      "keywords": "소비재 패키징, 블로우 성형 금형, 유니레버, 세리오플라스트, Form 3L, Rigid 10K Resin, SLA, 3D프린팅 금형, 패키지 시제품",
+      "datePublished": "2026-12-19T07:30:00+09:00",
+      "dateModified": "2026-12-19T07:30:00+09:00",
+      "author": { "@id": "https://3d-print.kr/#organization" },
+      "publisher": { "@id": "https://3d-print.kr/#organization" },
+      "mainEntityOfPage": { "@id": "https://3d-print.kr/cases/case-09.html" },
+      "about": [
+        { "@type": "Thing", "name": "산업용 3D프린터" },
+        { "@type": "Thing", "name": "소비재 패키징 금형" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3d-print.kr/cases/case-09.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "유니레버와 세리오플라스트는 3D프린터를 어디에 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보틀의 블로우 성형에 쓰는 금형을 Formlabs Form 3L과 Rigid 10K Resin으로 출력합니다. 원문에 따르면 유니레버의 협력 파트너사인 플라스틱 포장재 기업 세리오플라스트가 Form 3L을 도입해, 3D프린팅 금형을 대규모 산업 제조 장비인 블로우 성형 공정에 투입하는 새로운 워크플로를 개발했습니다. 금형으로 파일럿 보틀을 만들어 디자인을 검증하고 소량 생산에도 씁니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "블로우 성형은 무엇이고 왜 3D프린팅 금형이 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "블로우 성형(SBM)은 금형 안에서 가열된 플라스틱 튜브를 금형과 같은 형태가 될 때까지 팽창시키는 방식으로, 박벽 파트를 빠르게 대량 생산하는 오랜 표준 공정입니다. 사이클 타임이 약 1~2분으로 짧아 동일 부품 수백만 개를 낮은 단가에 생산합니다. 문제는 금형을 바꿀 때 드는 시간과 비용입니다. 원문에 따르면 표준 금형은 디자인 하나에 최대 12주를 기다려야 했지만, 3D프린팅 금형은 리드 타임을 최대 70%, 툴링 비용을 최대 90% 줄였습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rigid 10K Resin은 어떤 소재이고 금형이 몇 번 버티나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rigid 10K Resin은 유리 비율이 높게 충전된 산업용 등급 레진으로, 강도와 강성, 내열성을 겸비했습니다. 원문 기준 열변형 온도는 0.45 MPa에서 218°C, 탄성 계수는 10,000 MPa입니다. 이 소재로 출력한 금형은 치수 안정성과 반복성이 우수해 수백 번의 블로우 성형 사이클을 견뎠고, 표면 마감이 매끄러우며 0.5mm의 작은 구멍과 미세 피처까지 구현했습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "도입 효과는 숫자로 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원문 기준으로 Form 3L 도입 후 리드 타임을 최대 70% 단축하고 툴링 비용을 최대 90% 절감했으며, 단 2주 만에 200개의 파일럿 제품을 생산했습니다. 세리오플라스트 R&D 디자인 매니저 플라비오 밀리아렐리는 표준 금형에 비해 시간을 최대 70%, 비용을 90% 절약할 수 있고, 과거에는 하나의 디자인에만 최대 12주를 기다려야 했지만 이제는 5개의 디자인을 만들 수 있다고 말합니다. 70%·90%는 원문에 공개된 최대치이므로 실제 수치는 품목과 금형 구조에 따라 달라집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D프린팅 금형은 어떻게 정밀한 디테일과 치수를 맞추나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "금형을 출력한 뒤 폴리싱 장비나 수작업 샌딩으로 후처리해 임계 치수를 맞추고, 텍스처가 있는 표면은 CAD 작업으로 금형 캐비티에 구현합니다. Form 3L은 매끄러운 표면 마감과 높은 정밀도가 강점이며, 0.5mm의 작은 구멍과 미세 피처까지 표현합니다. 유니레버 CAD&프로토타입 책임자 스테파노 카데마르티리는 로고처럼 정밀하고 디테일한 표현도 실제 보틀에 고스란히 전달할 수 있겠다는 가능성을 확인했다고 말합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="3D프린트(미래교역) 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+          <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#lineup">장비 라인업</a>
+      <a href="../print-service.html">출력서비스</a>
+      <a href="../avenco.html">대형 로봇 프린터</a>
+      <a href="./" aria-current="page">설치사례</a>
+      <a href="../#fields">도입 분야</a>
+      <a href="../#process">도입 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="../#consult">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="drawer" id="mobile-nav">
+    <div class="wrap">
+      <ul>
+        <li><a href="../#lineup">장비 라인업</a></li>
+        <li><a href="../print-service.html">출력서비스</a></li>
+        <li><a href="../avenco.html">대형 로봇 3D프린터</a></li>
+        <li><a href="./">설치사례</a></li>
+        <li><a href="../#fields">도입 분야</a></li>
+        <li><a href="../#process">도입 절차</a></li>
+        <li><a href="../#faq">자주 묻는 질문</a></li>
+        <li><a class="btn btn-primary" href="../#consult">상담 신청</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="article">
+        <nav class="crumbs" aria-label="현재 위치">
+          <a href="../">홈</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="./">설치사례</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">유니레버 패키징 3D프린팅 금형</span>
+        </nav>
+        <div class="article-head">
+          <span class="kicker">Case 09 · Consumer Goods · Packaging</span>
+          <h1>패키지 금형 12주 대신<br>3D프린팅 금형으로<br>2주 만에 200개를 뽑는 이유</h1>
+          <div class="article-meta">
+            <span>3D프린트(미래교역)</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><time datetime="2026-12-19">2026년 12월 19일</time></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>읽는 시간 약 8분</span>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h2>한눈에 보기</h2>
+          <dl>
+            <dt>현장</dt>
+            <dd>영국 소비재 기업 유니레버(Unilever)와 FMCG 플라스틱 포장재 기업 세리오플라스트(Serioplast)의 이탈리아 R&amp;D센터 — 유니레버 제품은 190개 이상 국가에서 팔리고 매일 약 34억 명이 사용</dd>
+            <dt>과제</dt>
+            <dd>FMCG는 경쟁사보다 먼저 제품을 출시해야 함. 보틀 하나도 설계부터 완성품까지 수개월, 표준 금형은 디자인 하나에 최대 12주. 블로우 성형의 내부 압력과 높은 온도를 견디면서 치수·표면 정밀도를 지키는 금형이 필요</dd>
+            <dt>장비</dt>
+            <dd>Formlabs Form 3L(SLA) + Rigid 10K Resin — 유리 충전 산업용 레진, 열변형 온도 218°C(0.45 MPa), 탄성 계수 10,000 MPa</dd>
+            <dt>결과</dt>
+            <dd>리드 타임 최대 70% 단축, 툴링 비용 최대 90% 절감, 2주 만에 200개 파일럿 제품 생산. 디자인 하나에 12주 기다리던 금형 일정이 5개 디자인 병행으로 바뀜. 출력 금형은 수백 번의 블로우 성형 사이클을 견딤</dd>
+          </dl>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+          <b>목차</b>
+          <ol>
+            <li><a href="#start">어떤 회사가 무엇을 만들고 있나요?</a></li>
+            <li><a href="#problem">보틀 하나에 몇 달, 금형 하나에 12주 — 패키지 개발은 왜 느린가요?</a></li>
+            <li><a href="#choice">Form 3L과 Rigid 10K Resin을 고른 이유는 무엇인가요?</a></li>
+            <li><a href="#mold">3D프린팅 금형은 블로우 성형 공정을 어떻게 견뎌내나요?</a></li>
+            <li><a href="#result">도입 효과는 숫자로 얼마나 달라졌나요?</a></li>
+            <li><a href="#criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:56px;">
+    <div class="wrap">
+      <div class="article">
+        <div class="article-body">
+
+          <figure class="figure-photo">
+            <picture>
+              <source srcset="../assets/img/cases/case-09.webp" type="image/webp">
+              <img src="../assets/img/cases/case-09.jpg" alt="레진 3D프린터 빌드 플레이트에 올라간 보틀 블로우 성형용 금형 두 조각과 작업대 위의 무지 흰색 보틀 시제품, 캘리퍼스 (참고용 연출 이미지)" width="1600" height="900" loading="eager" fetchpriority="high">
+            </picture>
+            <figcaption>참고용 연출 이미지 (소비재 패키징 시제품과 3D프린팅 금형 검증 장면 예시) — 실제 유니레버·세리오플라스트의 작업실이나 실제 제작물 사진이 아니라, 사례 이해를 돕기 위해 만든 이미지입니다.</figcaption>
+          </figure>
+
+          <h2 id="start">어떤 회사가 무엇을 만들고 있나요?</h2>
+          <p><strong>유니레버(Unilever)</strong>는 Dove, Vaseline, POND'S, Lipton, Ben &amp; Jerry's, Snuggle 같은 브랜드를 가진 영국의 세계적인 생활용품 다국적 기업입니다. 원문에 따르면 유니레버의 제품은 <strong>190개 이상의 국가</strong>에서 판매되며, 매일 약 <strong>34억 명</strong>이 사용하는 세계에서 가장 큰 소비재 기업 중 하나입니다.</p>
+          <p>이런 기업을 흔히 <strong>FMCG(Fast-moving consumer goods, 일상 소비재)</strong> 기업이라고 부릅니다. 소비자 수요가 늘 일정하게 존재하는 산업이어서 다른 브랜드와의 경쟁이 치열합니다. 브랜드는 가능한 한 빨리, 경쟁사보다 먼저 제품을 시장에 내야 하고, 변화하는 소비자 니즈에 맞춰 제품을 계속 혁신해야 합니다. 원문은 이 경쟁에서 <strong>제품의 패키징</strong>을 브랜드 혁신의 가장 중요한 영역 중 하나로 꼽습니다. 패키지 디자인이 담긴 내용물만큼이나 소비자 인식에 영향을 주기 때문입니다.</p>
+          <p>패키지는 제품의 유형과 안전성, 지속 가능성, 미학적 호감도 등을 고려해 여러 소재를 비교한 뒤 결정합니다. 대부분의 제품 용기는 <strong>블로우 성형(SBM)</strong>이라는 방식으로 만들어집니다. 품질이 우수한 박벽 파트를 빠르게 대량 생산하려고 오랫동안 확립된 공정입니다.</p>
+          <p>원문에서 3D프린팅 워크플로를 이끈 곳은 FMCG 산업용 플라스틱 포장재를 개발·생산하는 글로벌 기업이자 유니레버의 협력 파트너사인 <strong>세리오플라스트(Serioplast)</strong>입니다. 세리오플라스트는 Formlabs의 <strong>Form 3L</strong> 3D프린터를 도입해, 3D프린팅 금형을 대규모 산업 제조 장비에 투입하는 새로운 워크플로를 이탈리아 R&amp;D센터에서 개발했습니다.</p>
+          <p>인터뷰에는 두 사람이 등장합니다. 유니레버 CAD&amp;프로토타입 책임자 <strong>스테파노 카데마르티리(Stefano Cademartiri)</strong>와 세리오플라스트 R&amp;D 디자인 매니저 <strong>플라비오 밀리아렐리(Flavio Migliarelli)</strong>입니다.</p>
+
+          <h2 id="problem">보틀 하나에 몇 달, 금형 하나에 12주 — 패키지 개발은 왜 느린가요?</h2>
+          <p>원문은 단순한 보틀 하나를 만드는 데도 디자인과 제조 공정을 거쳐 제품이 담긴 완제품으로 소비자에게 선보이기까지 <strong>대체로 수개월</strong>이 걸린다고 설명합니다. 그 중심에 블로우 성형 금형이 있습니다. 블로우 성형은 금형 안에서 가열된 플라스틱 튜브를 금형과 같은 형태가 될 때까지 팽창시키는 공정으로, 사이클 타임이 약 <strong>1~2분</strong>으로 짧고 물량이 많을 때 효율이 매우 높아 동일한 부품 수백만 개를 낮은 단가에 생산할 수 있습니다.</p>
+          <p>문제는 완성된 대량 생산 공정이 아니라, 그 앞의 <strong>디자인 반복</strong>입니다. 패키지 디자인을 바꿀 때마다 표준 금형을 새로 주문해야 하는데, 원문에 따르면 <strong>금형 하나에 최대 12주</strong>를 기다려야 했습니다. 카데마르티리 책임자는 소비재 기업의 속도를 이렇게 말합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"우리와 같은 소비재 기업은 가능하면 빨리, 경쟁사보다 먼저 제품을 시장에 출시해야 합니다. 소비자에게 최단 시간 내에 최고의 제품을 가장 저렴한 가격에 제공해야 하죠. 3D프린팅은 이 프로세스의 속도를 높이는 데 큰 도움이 됩니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 스테파노 카데마르티리(Stefano Cademartiri), 유니레버 CAD&amp;프로토타입 책임자 (원문 인터뷰)</p>
+          </blockquote>
+          <p>정리하면 패키지 금형에는 세 가지 요구가 겹칩니다. 첫째, <strong>빠른 반복</strong>입니다. 둘째, 블로우 성형의 <strong>내부 압력과 높은 온도를 견디는 강도·강성·내열성</strong>입니다. 셋째, 로고와 텍스처가 실제 보틀에 그대로 옮겨질 만큼의 <strong>표면·치수 정밀도</strong>입니다.</p>
+          <div class="note-box">세 가지 요구를 한 번에 만족하는 금형을 찾는 것이 이 사례의 출발점입니다. 유니레버와 세리오플라스트는 블로우 성형 공정의 내부 압력과 높은 온도를 견디면서 치수 정확도와 안정성이 변함없이 우수한 소재가 필요했습니다.</div>
+
+          <h2 id="choice">Form 3L과 Rigid 10K Resin을 고른 이유는 무엇인가요?</h2>
+          <p>세리오플라스트가 선택한 장비는 Formlabs의 <strong>Form 3L</strong>입니다. 원문은 Form 3L을 매끄러운 표면 마감과 높은 정밀도를 가진 SLA 3D프린터로 소개하며, 툴이 최종 파트로 전달되고 분리가 용이한 점을 이점으로 꼽습니다. 대형 스케일의 파트와 금형을 만들 수 있는 크기이면서도 사무 공간에 설치할 수 있을 만큼 컴팩트한 장비라고 설명합니다.</p>
+          <p>소재로는 Formlabs의 추천으로 <strong>Rigid 10K Resin</strong>을 골랐습니다. 유리 비율이 높게 충전된 산업용 등급 레진으로, 강도와 강성, 내열성을 모두 갖췄습니다. 원문 기준으로 열변형 온도는 0.45 MPa에서 <strong>218°C</strong>, 탄성 계수는 <strong>10,000 MPa</strong>입니다. 블로우 성형 금형이 견뎌야 하는 열과 압력 조건에 맞춘 선택입니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>장비</td><td>Formlabs Form 3L — 대형 포맷 SLA. 매끄러운 표면 마감, 높은 정밀도, 툴을 최종 파트로 전달, 분리 용이, 사무 공간 설치 가능한 크기</td></tr>
+              <tr><td>소재</td><td>Rigid 10K Resin — 유리 충전 산업용 등급, 열변형 온도 218°C(0.45 MPa), 탄성 계수 10,000 MPa</td></tr>
+              <tr><td>적용 공정</td><td>보틀 블로우 성형 금형 — 냉각·후경화 거쳐 후처리 후 성형 장비에 투입</td></tr>
+            </tbody>
+          </table>
+          <p>카데마르티리 책임자는 화면 속 디자인이 며칠 또는 몇 주 뒤 실제 손에 잡히는 제품이 되는 과정을 이렇게 표현했습니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"3D프린터는 꿈을 실현해줌으로써 우리에게 큰 영향을 줍니다. 화면에서 보이는 무언가를 몇 주 후에는 손에 쥐고 있게 되고, 진짜 보틀에 담아 캡으로 닫고 라벨을 붙여 시장에 선보이게 해줍니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 스테파노 카데마르티리(Stefano Cademartiri), 유니레버 CAD&amp;프로토타입 책임자 (원문 인터뷰)</p>
+          </blockquote>
+
+          <h2 id="mold">3D프린팅 금형은 블로우 성형 공정을 어떻게 견뎌내나요?</h2>
+          <p>금형은 블로우 성형의 압력과 열을 반복해서 받습니다. 원문에 따르면 Rigid 10K Resin으로 출력한 금형은 <strong>치수 안정성</strong>이 우수하고 <strong>반복성</strong>이 커서 <strong>수백 번의 블로우 성형 사이클</strong>을 견뎠습니다. 표면 마감도 매끄러워 <strong>0.5mm의 작은 구멍</strong>과 미세 피처까지 구현할 수 있었고, 그만큼 정밀한 금형을 만들 수 있었습니다.</p>
+          <p>출력 뒤에는 후처리가 붙습니다. 금형을 출력한 다음 폴리싱 장비나 수작업 샌딩으로 <strong>임계 치수</strong>를 맞추고, 텍스처가 있는 표면은 CAD 작업으로 금형 캐비티에 구현했습니다. 원문은 이 과정을 거쳐 금형이 최종 파트로 성형 장비에 전달된다고 설명합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"금형에 로고와 같이 정밀하고 디테일한 표현을 하려면 엄청나게 정밀해야 합니다. Form3L에서 Rigid 10K Resin으로 출력하니 실제 보틀에 고스란히 전달할 수 있는 디테일을 훌륭하게 제작할 수 있겠다는 가능성이 생겼습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 스테파노 카데마르티리(Stefano Cademartiri), 유니레버 CAD&amp;프로토타입 책임자 (원문 인터뷰)</p>
+          </blockquote>
+          <div class="note-box">금형의 정밀도를 결정하는 것은 프린터의 해상도만이 아닙니다. 미세 구멍과 표면 텍스처를 CAD에서 캐비티로 설계하고, 출력 뒤 폴리싱·샌딩으로 임계 치수를 맞추는 전 과정이 금형의 완성도를 만듭니다.</div>
+
+          <h2 id="result">도입 효과는 숫자로 얼마나 달라졌나요?</h2>
+          <p>원문이 밝힌 결과는 구체적입니다. 유니레버와 세리오플라스트는 Formlabs Form 3L로 <strong>리드 타임을 최대 70% 단축</strong>하고 <strong>툴링 비용을 최대 90% 절감</strong>해, 단 <strong>2주 만에 200개의 파일럿 제품</strong>을 생산했습니다. 3D프린팅 덕분에 보틀 블로우 성형을 70% 빠르고 90% 저렴하게 제작할 수 있게 된 것입니다.</p>
+          <p>일정의 의미는 더 큽니다. 원문 인터뷰에서 밀리아렐리 매니저는 이렇게 말합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"3D프린팅 금형을 사용하면 표준 금형에 비해 시간을 최대 70%, 비용을 90% 절약할 수 있습니다. 과거에는 하나의 디자인에만 최대 12주를 기다려야 했지만 이제는 5개의 디자인을 만들 수 있습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 플라비오 밀리아렐리(Flavio Migliarelli), 세리오플라스트 R&amp;D 디자인 매니저 (원문 인터뷰)</p>
+          </blockquote>
+          <p>즉 같은 기간에 디자인 <strong>1개</strong>를 검증하던 일정이 디자인 <strong>5개</strong>를 비교하는 일정으로 바뀝니다. 소비재 패키지처럼 디자인 시안을 여러 개 만들어 시장 반응과 사용성을 검토하는 분야에서는, 금형 대기 시간이 사라지는 것만으로 시도할 수 있는 안의 수가 달라집니다. 원문은 앞으로도 3D프린팅 기반의 새 워크플로를 통해 더 우수한 제품을 더 빨리 출시하고, 패키지 개발의 시간과 비용, 위험을 대폭 줄여 나갈 계획이라고 전합니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>회사</td><td>유니레버(Unilever) — 영국 소비재 기업, 190개 이상 국가 판매, 매일 약 34억 명 사용. 협력 파트너 세리오플라스트(Serioplast) — FMCG 플라스틱 포장재 기업, 이탈리아 R&amp;D센터</td></tr>
+              <tr><td>공정</td><td>보틀 블로우 성형(SBM) — 사이클 타임 약 1~2분, 동일 부품 수백만 개 대량 생산</td></tr>
+              <tr><td>과제</td><td>표준 금형은 디자인 하나에 최대 12주 대기. 블로우 성형의 내부 압력·고온 견디는 소재 필요</td></tr>
+              <tr><td>장비·소재</td><td>Formlabs Form 3L(SLA) + Rigid 10K Resin — 열변형 온도 218°C(0.45 MPa), 탄성 계수 10,000 MPa</td></tr>
+              <tr><td>정밀도</td><td>표면 마감 매끄러움, 0.5mm 작은 구멍과 미세 피처 구현, 수백 번의 블로우 성형 사이클 견딤</td></tr>
+              <tr><td>효과</td><td>리드 타임 최대 70% 단축, 툴링 비용 최대 90% 절감, 2주 만에 200개 파일럿 제품 생산, 디자인 1개 → 5개 병행</td></tr>
+            </tbody>
+          </table>
+          <p>다만 70%와 90%는 원문에 공개된 최대치입니다. 실제 단축률과 절감률은 보틀 형상, 금형 구조, 후처리 범위, 기존 외주 조건에 따라 달라지므로 자사 품목 기준으로 계산해야 합니다.</p>
+
+          <h2 id="criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</h2>
+          <p>이 사례는 세계적인 소비재 기업의 이야기이지만, 판단 기준은 국내 포장재·소비재 제조업에도 그대로 적용됩니다. 신제품 패키지 디자인을 여러 안 검토하고, 금형을 바꿀 때마다 외주 대기 시간이 일정을 잡아먹는 현장이라면 같은 구조를 검토할 수 있습니다. 상담 전에 다음 다섯 가지를 정리해 두면 구성이 빠르게 좁혀집니다.</p>
+          <ol style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li><strong>디자인·금형 변경 빈도</strong> — 한 해 몇 개의 패키지 디자인을 검토하는지, 표준 금형 대기(원문 기준 최대 12주)가 일정을 얼마나 잡아먹는지 셉니다.</li>
+            <li><strong>공정 조건</strong> — 블로우 성형처럼 온도와 압력이 걸리는 공정인지, 금형에 필요한 내열·강성 기준이 무엇인지 확인합니다.</li>
+            <li><strong>정밀 디테일</strong> — 로고, 표면 텍스처, 0.5mm급 미세 구멍 등 금형에 옮겨야 할 형상과 임계 치수를 정리합니다.</li>
+            <li><strong>후처리 범위</strong> — 폴리싱 장비와 수작업 샌딩 등 임계 치수를 맞출 후처리 방법과 소요 시간을 정합니다.</li>
+            <li><strong>파일럿 수량과 목표 일정</strong> — 원문은 2주에 200개 파일럿 제품을 생산했습니다. 필요한 파일럿 수량과 출시 목표일을 먼저 정합니다.</li>
+          </ol>
+          <div class="note-box">이 다섯 가지를 상담 신청서에 간단히 적어 주시면, 같은 용도의 사례를 기준으로 장비·소재·후처리 구성을 비교해 드립니다. 검토 중인 보틀이나 용기의 도면·3D 파일, 현재 금형 외주 비용과 기간이 적힌 자료가 있으면 더 정확합니다.</div>
+
+          <div class="article-cta">
+            <h2>패키지 금형을 바꿀 때마다 외주를 기다리고 있나요?</h2>
+            <p>디자인 검토 빈도와 공정 조건, 필요한 정밀도, 파일럿 수량을 알려 주시면 산업용 레진·파우더 장비 구성과 적용 가능성을 견적과 함께 정리해 드립니다.</p>
+            <a class="btn btn-primary btn-lg" href="../#consult">도입 상담 신청</a>
+          </div>
+
+          <h2 id="faq">자주 묻는 질문</h2>
+          <div class="faq" style="margin-top:18px;">
+            <details>
+              <summary>유니레버와 세리오플라스트는 3D프린터를 어디에 쓰나요?</summary>
+              <div class="a"><p>보틀의 블로우 성형에 쓰는 금형을 Formlabs Form 3L과 Rigid 10K Resin으로 출력합니다. 원문에 따르면 유니레버의 협력 파트너사인 플라스틱 포장재 기업 세리오플라스트가 Form 3L을 도입해, 3D프린팅 금형을 대규모 산업 제조 장비인 블로우 성형 공정에 투입하는 새로운 워크플로를 개발했습니다. 금형으로 파일럿 보틀을 만들어 디자인을 검증하고 소량 생산에도 씁니다.</p></div>
+            </details>
+            <details>
+              <summary>블로우 성형은 무엇이고 왜 3D프린팅 금형이 유리한가요?</summary>
+              <div class="a"><p>블로우 성형(SBM)은 금형 안에서 가열된 플라스틱 튜브를 금형과 같은 형태가 될 때까지 팽창시키는 방식으로, 박벽 파트를 빠르게 대량 생산하는 오랜 표준 공정입니다. 사이클 타임이 약 1~2분으로 짧아 동일 부품 수백만 개를 낮은 단가에 생산합니다. 문제는 금형을 바꿀 때 드는 시간과 비용입니다. 원문에 따르면 표준 금형은 디자인 하나에 최대 12주를 기다려야 했지만, 3D프린팅 금형은 리드 타임을 최대 70%, 툴링 비용을 최대 90% 줄였습니다.</p></div>
+            </details>
+            <details>
+              <summary>Rigid 10K Resin은 어떤 소재이고 금형이 몇 번 버티나요?</summary>
+              <div class="a"><p>Rigid 10K Resin은 유리 비율이 높게 충전된 산업용 등급 레진으로, 강도와 강성, 내열성을 겸비했습니다. 원문 기준 열변형 온도는 0.45 MPa에서 218°C, 탄성 계수는 10,000 MPa입니다. 이 소재로 출력한 금형은 치수 안정성과 반복성이 우수해 수백 번의 블로우 성형 사이클을 견뎠고, 표면 마감이 매끄러우며 0.5mm의 작은 구멍과 미세 피처까지 구현했습니다.</p></div>
+            </details>
+            <details>
+              <summary>도입 효과는 숫자로 얼마인가요?</summary>
+              <div class="a"><p>원문 기준으로 Form 3L 도입 후 리드 타임을 최대 70% 단축하고 툴링 비용을 최대 90% 절감했으며, 단 2주 만에 200개의 파일럿 제품을 생산했습니다. 세리오플라스트 R&amp;D 디자인 매니저 플라비오 밀리아렐리는 표준 금형에 비해 시간을 최대 70%, 비용을 90% 절약할 수 있고, 과거에는 하나의 디자인에만 최대 12주를 기다려야 했지만 이제는 5개의 디자인을 만들 수 있다고 말합니다. 70%·90%는 원문에 공개된 최대치이므로 실제 수치는 품목과 금형 구조에 따라 달라집니다.</p></div>
+            </details>
+            <details>
+              <summary>3D프린팅 금형은 어떻게 정밀한 디테일과 치수를 맞추나요?</summary>
+              <div class="a"><p>금형을 출력한 뒤 폴리싱 장비나 수작업 샌딩으로 후처리해 임계 치수를 맞추고, 텍스처가 있는 표면은 CAD 작업으로 금형 캐비티에 구현합니다. Form 3L은 매끄러운 표면 마감과 높은 정밀도가 강점이며, 0.5mm의 작은 구멍과 미세 피처까지 표현합니다. 유니레버 CAD&amp;프로토타입 책임자 스테파노 카데마르티리는 로고처럼 정밀하고 디테일한 표현도 실제 보틀에 고스란히 전달할 수 있겠다는 가능성을 확인했다고 말합니다.</p></div>
+            </details>
+          </div>
+
+          <p class="source-note">이 페이지는 Formlabs 국내 파트너가 공개한 유니레버(Unilever)·세리오플라스트(Serioplast)의 Formlabs 도입 사례(엘코퍼레이션 Applications)를 미래교역이 도입 검토 관점에서 새로 구성한 것입니다. 원문: <a href="https://www.lcorporation.co.kr/app_view.asp?idx=102&amp;t_name=BOARD3" target="_blank" rel="nofollow noopener">엘코퍼레이션 Applications — Formlabs X Unilever</a>. 본문의 수치와 인터뷰 인용은 원문에 공개된 내용을 정리한 것이며, 원문 문장을 그대로 전재하지 않고 재구성했습니다. 사진은 원문에서 가져오지 않았습니다. 본문 상단 이미지는 같은 사례 구성(소비재 패키징 시제품과 레진 3D프린팅 금형)을 보여 주기 위한 참고용 연출 이미지로, 실제 유니레버·세리오플라스트의 작업실이나 제작물 사진이 아닙니다.</p>
+
+          <nav class="pager" aria-label="사례 이동">
+            <a href="./">← 설치사례 목록</a>
+            <a href="case-08.html">이전 사례: 도먼 프로덕츠 애프터마켓 부품</a>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+              <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+        </a>
+        <p>Formlabs SLA·SLS 산업용 3D프린터와 전용 소재, 후처리 장비, 설치·교육, 기술지원을 제공합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>장비</h4>
+        <ul>
+          <li><a href="../#lineup">Form 4 / Form 4B</a></li>
+          <li><a href="../#lineup">Form 4L / Form 4BL</a></li>
+          <li><a href="../#lineup">Fuse 1+ 30W</a></li>
+          <li><a href="../#lineup">Fuse X1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="../print-service.html">출력서비스</a></li>
+          <li><a href="./">설치사례</a></li>
+          <li><a href="../#fields">도입 분야</a></li>
+          <li><a href="../#process">도입 절차</a></li>
+          <li><a href="../#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>문의</h4>
+        <ul>
+          <li><a class="footer-mail" href="mailto:info@3d-print.kr">info@3d-print.kr</a></li>
+          <li class="footer-contact">상담 : 미래교역 이정엽 부장 <a class="footer-tel" href="tel:010-9977-8599">010-9977-8599</a></li>
+          <li>상담 신청 폼으로 접수됩니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3D프린트(미래교역). All rights reserved.</span>
+      <span>본 사이트의 상담은 상담 신청 폼과 이메일, 전화로 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
