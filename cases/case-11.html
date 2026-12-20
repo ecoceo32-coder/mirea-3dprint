@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>폴리우레탄 금형을 금속 대신 3D프린팅으로, 카스탈론이 Form 3L을 고른 이유 | 설치사례 11</title>
+<meta name="description" content="미국 일리노이주 맞춤형 폴리우레탄 제조업체 카스탈론(Kastalon Inc)이 Formlabs Form 3L SLA 3D프린터와 Rigid 10K Resin으로 폴리우레탄 부품용 금형을 출력한 사례. ±0.005인치 공차, 180~300°F 내열, 합리적 가격 세 조건을 충족해 0.03125인치 간격 24개 핀 테일 풀러 클램프 몰드를 반나절 만에 출력하고, 충돌 방지 휠 금형으로 25개를 주조한 과정을 정리했습니다.">
+<meta name="keywords" content="폴리우레탄 금형, 폴리우레탄 부품, 카스탈론, Kastalon, Form 3L, Formlabs, Rigid 10K Resin, SLA 3D프린터, 3D프린팅 금형, 금형 대체, 고온 레진, 테일 풀러 클램프, 충돌 방지 휠, 산업용 부품, 3D프린터 설치사례, 미래교역">
+<meta name="author" content="3D프린트(미래교역)">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f1319">
+<link rel="canonical" href="https://3d-print.kr/cases/case-11.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="3D프린트(미래교역)">
+<meta property="og:title" content="폴리우레탄 금형을 금속 대신 3D프린팅으로, 카스탈론이 Form 3L을 고른 이유">
+<meta property="og:description" content="카스탈론이 Formlabs Form 3L과 Rigid 10K 고온 레진으로 폴리우레탄 부품용 금형을 출력합니다. ±0.005인치 공차와 180~300°F 내열, 합리적 가격 세 조건을 맞춘 사례입니다.">
+<meta property="og:url" content="https://3d-print.kr/cases/case-11.html">
+<meta property="og:image" content="https://3d-print.kr/assets/img/cases/case-11-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SLA 레진 3D프린터 빌드 플레이트에 올라간 핀 배열 금형과 작업대 위의 폴리우레탄 롤러·휠·브레이크 패드, 캘리퍼스와 도면 (참고용 연출 이미지)">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-21T07:30:00+09:00">
+<meta property="article:section" content="설치사례">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="폴리우레탄 금형을 금속 대신 3D프린팅으로, 카스탈론이 Form 3L을 고른 이유">
+<meta name="twitter:description" content="±0.005인치 공차, 180~300°F 내열, 합리적 가격. 세 조건을 맞춘 Form 3L과 Rigid 10K 고온 레진으로 폴리우레탄 부품 금형을 출력한 카스탈론 사례.">
+<meta name="twitter:image" content="https://3d-print.kr/assets/img/cases/case-11-og.jpg">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3d-print.kr/cases/case-11.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://3d-print.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "설치사례", "item": "https://3d-print.kr/cases/" },
+        { "@type": "ListItem", "position": 3, "name": "카스탈론 폴리우레탄 금형 3D프린팅", "item": "https://3d-print.kr/cases/case-11.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://3d-print.kr/cases/case-11.html#article",
+      "headline": "폴리우레탄 금형을 금속 대신 3D프린팅으로, 카스탈론이 Form 3L을 고른 이유",
+      "description": "미국 일리노이주의 맞춤형 폴리우레탄 제조업체 카스탈론(Kastalon Inc)이 Formlabs Form 3L SLA 3D프린터와 Rigid 10K Resin으로 폴리우레탄 부품용 금형을 출력한 사례입니다. ±0.005인치 공차, 180~300°F 내열, 합리적 가격 세 조건을 충족해 복잡한 핀 배열 금형을 반나절 만에 출력하고, 충돌 방지 휠 금형으로 25개를 주조했습니다.",
+      "image": "https://3d-print.kr/assets/img/cases/case-11-og.jpg",
+      "inLanguage": "ko-KR",
+      "articleSection": "설치사례",
+      "keywords": "폴리우레탄 금형, 카스탈론, Kastalon, Form 3L, Rigid 10K Resin, SLA, 3D프린팅 금형, 금형 대체, 고온 레진",
+      "datePublished": "2026-12-21T07:30:00+09:00",
+      "dateModified": "2026-12-21T07:30:00+09:00",
+      "author": { "@id": "https://3d-print.kr/#organization" },
+      "publisher": { "@id": "https://3d-print.kr/#organization" },
+      "mainEntityOfPage": { "@id": "https://3d-print.kr/cases/case-11.html" },
+      "about": [
+        { "@type": "Thing", "name": "산업용 3D프린터" },
+        { "@type": "Thing", "name": "폴리우레탄 부품 금형 제작" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3d-print.kr/cases/case-11.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "카스탈론은 3D프린터를 어디에 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "폴리우레탄 부품을 주조할 맞춤형 금형을 만들 때 씁니다. 카스탈론은 컨베이어 롤러, 롤러코스터 브레이크 패드, 항공기 휠 초크 등 다양한 폴리우레탄 부품을 생산하며, 원문에 따르면 3D프린팅 도입으로 수백 개의 맞춤형 금형을 설계·제작해 수십만 개의 부품을 생산하는 기업이 되었습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "왜 알루미늄·강철 대신 3D프린팅 금형을 택했나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "알루미늄·강철 금형은 가공 비용과 단기 생산·프로토타입 효율을 따져야 하고, 연동 기능이 많거나 핀이 작고 많은 복잡한 설계에서 제약이 컸습니다. 3D프린팅은 금속 주형으로 완성할 수 없는 설계 기능과 형상을 시도하게 하고, 가공 주형 낭비 걱정 없이 설계를 바꾸며, 기계 공장 일정에 묶이지 않고 테스트와 반복을 가능하게 했습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Form 3L을 고른 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "카스탈론이 요구한 세 가지 조건은 ±0.005인치 공차를 처리할 수 있는 장비, 180~300°F(약 82~149°C) 온도를 견디는 재료, 합리적인 가격이었습니다. 원문에 따르면 이 세 조건을 모두 충족한 제품은 Formlabs Form 3L뿐이었고, 실제 금형 출력에는 Rigid 10K 고온 레진을 사용했습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D프린팅 금형으로 만든 대표 부품은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "0.03125인치 간격으로 24개의 핀을 배열한 테일 풀러 클램프 몰드와 컨베이어 시스템의 충돌 방지 휠 금형입니다. 원문에 따르면 테일 풀러 클램프 몰드는 2시간 동안 디자인해 약 30달러의 재료 비용으로 반나절 만에 설계·출력했고, 바퀴 폭 2인치·0.125인치 간격(약 50.8mm·3.18mm)의 충돌 방지 휠은 Form 3L과 Rigid 10K 고온 레진으로 가공 금형 비용의 극히 일부만 들여 25개를 주조했습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D프린팅 금형 도입으로 실제로 무엇이 달라졌나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원문은 처음에는 3D프린팅 금형을 기존 방식에 더하는 것이 쉽지 않았지만, 기계적 특성과 공차, 기하학적 자유도를 입증하면서 엔지니어 모두가 적극 활용하게 되었다고 전합니다. 제품 엔지니어 브라이언 베어는 Form 3L 도입 후 정말 작고 다양한 디자인의 휠을 만들 수 있었고, Form 3L이 없었다면 불가능한 작업이었다고 말했습니다. 수천 달러의 인건비와 자재 비용이 드는 공정도 최적화할 수 있게 되었습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="3D프린트(미래교역) 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+          <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#lineup">장비 라인업</a>
+      <a href="../print-service.html">출력서비스</a>
+      <a href="../avenco.html">대형 로봇 프린터</a>
+      <a href="./" aria-current="page">설치사례</a>
+      <a href="../#fields">도입 분야</a>
+      <a href="../#process">도입 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="../#consult">상담 신청</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-nav">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="drawer" id="mobile-nav">
+    <div class="wrap">
+      <ul>
+        <li><a href="../#lineup">장비 라인업</a></li>
+        <li><a href="../print-service.html">출력서비스</a></li>
+        <li><a href="../avenco.html">대형 로봇 3D프린터</a></li>
+        <li><a href="./">설치사례</a></li>
+        <li><a href="../#fields">도입 분야</a></li>
+        <li><a href="../#process">도입 절차</a></li>
+        <li><a href="../#faq">자주 묻는 질문</a></li>
+        <li><a class="btn btn-primary" href="../#consult">상담 신청</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <div class="article">
+        <nav class="crumbs" aria-label="현재 위치">
+          <a href="../">홈</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="./">설치사례</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">카스탈론 폴리우레탄 금형 3D프린팅</span>
+        </nav>
+        <div class="article-head">
+          <span class="kicker">Case 11 · Manufacturing · Polyurethane Molds</span>
+          <h1>폴리우레탄 금형을 금속 대신<br>3D프린팅으로, 카스탈론이<br>Form 3L을 고른 이유</h1>
+          <div class="article-meta">
+            <span>3D프린트(미래교역)</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><time datetime="2026-12-21">2026년 12월 21일</time></span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>읽는 시간 약 8분</span>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h2>한눈에 보기</h2>
+          <dl>
+            <dt>현장</dt>
+            <dd>미국 일리노이주의 맞춤형 폴리우레탄 제조업체 카스탈론(Kastalon Inc, Kastalon Polyurethane Products) — 1963년 설립, 조립 라인용 컨베이어 롤러·롤러코스터 브레이크 패드·항공기 휠 초크 등 수천 종의 맞춤형 폴리우레탄 부품 생산</dd>
+            <dt>과제</dt>
+            <dd>엄격한 공차와 장시간 하중 지지로 인한 변형을 모두 고려해야 하는 부품. 알루미늄·강철 금형은 가공 비용과 단기 생산·프로토타입 효율, 핀이 작고 많은 복잡한 설계에서 제약이 컸음</dd>
+            <dt>장비</dt>
+            <dd>Formlabs Form 3L SLA 3D프린터 + Rigid 10K Resin(고온 레진) — ±0.005인치 공차, 180~300°F 내열, 합리적 가격 세 조건을 모두 충족한 제품</dd>
+            <dt>결과</dt>
+            <dd>0.03125인치 간격 24개 핀 테일 풀러 클램프 몰드를 2시간 설계·약 30달러 재료비로 반나절 만에 출력. 충돌 방지 휠 금형으로 25개 주조. 수백 개 맞춤형 금형으로 수십만 개 폴리우레탄 부품 생산</dd>
+          </dl>
+        </div>
+
+        <nav class="toc" aria-label="목차">
+          <b>목차</b>
+          <ol>
+            <li><a href="#start">카스탈론은 어떤 회사이고 무엇을 만드나요?</a></li>
+            <li><a href="#problem">알루미늄·강철 금형으로는 왜 한계가 있었나요?</a></li>
+            <li><a href="#choice">Form 3L을 고른 세 가지 조건은 무엇이었나요?</a></li>
+            <li><a href="#use">3D프린팅 금형으로 어떤 부품을 만들었나요?</a></li>
+            <li><a href="#result">도입 효과는 무엇이고 무엇이 달라졌나요?</a></li>
+            <li><a href="#criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:56px;">
+    <div class="wrap">
+      <div class="article">
+        <div class="article-body">
+
+          <figure class="figure-photo">
+            <picture>
+              <source srcset="../assets/img/cases/case-11.webp" type="image/webp">
+              <img src="../assets/img/cases/case-11.jpg" alt="SLA 레진 3D프린터 빌드 플레이트에 올라간 핀 배열 금형과 작업대 위의 폴리우레탄 롤러·휠·브레이크 패드, 캘리퍼스와 도면 (참고용 연출 이미지)" width="1600" height="900" loading="eager" fetchpriority="high">
+            </picture>
+            <figcaption>참고용 연출 이미지 (폴리우레탄 부품 금형을 출력한 레진 3D프린터와 주조 부품 장면 예시) — 실제 카스탈론의 작업실이나 실제 제작물 사진이 아니라, 사례 이해를 돕기 위해 만든 이미지입니다.</figcaption>
+          </figure>
+
+          <h2 id="start">카스탈론은 어떤 회사이고 무엇을 만드나요?</h2>
+          <p><strong>카스탈론(Kastalon Inc, Kastalon Polyurethane Products)</strong>은 <strong>1963년 설립된 미국 일리노이주의 맞춤형 폴리우레탄 제조업체</strong>입니다. 원문은 카스탈론이 최고 품질의 재료와 엔지니어링 전문 지식으로 고객의 특정 요구사항을 충족시켜 온 회사라고 소개합니다. 수십 년 동안 고객의 다양한 요구에 맞는 수천 개의 맞춤형 폴리우레탄 부품을 만들기 위해 최적의 솔루션을 고민해 왔습니다.</p>
+          <p>카스탈론이 만드는 부품은 이름만 들어도 쓰임이 짐작되는 것들입니다. <strong>조립 라인용 컨베이어 롤러, 롤러코스터용 브레이크 패드, 전투기를 제자리에 고정하는 휠 초크</strong>처럼 제품 전체 시스템이 제대로 작동하는 데 꼭 필요한 부품입니다. 원문은 이런 부품이 대형 조립품의 일부로 매끄럽게 동작하려면, 최적화된 재료를 써서 <strong>엄격한 공차</strong>와 <strong>장기간 하중을 지지하면서 생기는 변형</strong>을 모두 고려해 설계해야 한다고 설명합니다.</p>
+          <p>그 요구를 만족시키기 위해 카스탈론이 찾은 해답이 <strong>3D프린팅</strong>이었습니다. 원문에 따르면 카스탈론은 3D프린팅 도입을 계기로 <strong>수백 개의 맞춤형 금형을 설계·제작해 수십만 개의 폴리우레탄 부품을 생산하는 기업</strong>으로 거듭났습니다.</p>
+
+          <h2 id="problem">알루미늄·강철 금형으로는 왜 한계가 있었나요?</h2>
+          <p>3D프린터를 도입하기 전, 카스탈론은 <strong>알루미늄이나 강철로 부품 금형을 만들 수 있는지</strong>를 먼저 따졌습니다. 다른 제조업체들처럼 <strong>가공 공정의 비용</strong>과 <strong>단기 생산·프로토타입 제작의 효율</strong>을 함께 계산해야 했습니다.</p>
+          <p>문제는 설계가 조금만 복잡해도 금속 금형의 제약이 커진다는 점이었습니다. 원문은 <strong>연동 기능이 많거나 핀이 너무 작거나 많아 성형하기 복잡한 설계</strong>는 금형 제작 자체가 어렵다고 전합니다. 금속 주형은 한 번 깎으면 되돌리기 어렵고, 작은 부분 하나를 고치려 해도 기계 공장 일정에 묶여 테스트와 반복이 느려집니다.</p>
+          <div class="note-box">3D프린팅을 도입하면서 카스탈론 엔지니어링 팀은 <strong>금속 주형으로는 완성할 수 없는 설계 기능과 형상</strong>을 시도할 수 있게 되었습니다. 가공된 주형을 버리는 낭비를 걱정하지 않고 설계를 바꿀 수 있고, 기계 공장이 멈출 걱정 없이 광범위하게 테스트하고 반복할 수 있어 새 설계 개발에 주저하지 않게 되었다고 원문은 설명합니다.</div>
+
+          <h2 id="choice">Form 3L을 고른 세 가지 조건은 무엇이었나요?</h2>
+          <p>카스탈론은 아무 3D프린터나 고르지 않았습니다. 원문에 따르면 엔지니어링 팀은 장비에 <strong>세 가지 요구사항</strong>을 걸었습니다.</p>
+          <ul style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li><strong>±0.005인치(약 ±0.13mm) 공차를 처리할 수 있는 장비</strong> — 엄격한 공차가 걸린 폴리우레탄 부품을 주조할 금형이기 때문입니다.</li>
+            <li><strong>180~300°F(약 82~149°C) 온도를 견디는 재료</strong> — 주조 공정의 열을 견뎌야 했습니다.</li>
+            <li><strong>합리적인 가격</strong> — 금속 가공 금형을 대체하려면 투자 비용이 맞아야 했습니다.</li>
+          </ul>
+          <p>이 세 가지를 모두 충족한 제품은 <strong>Formlabs Form 3L</strong>이 유일했다고 제품 엔지니어는 말합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"① ±0.005인치의 공차를 처리할 수 있는 장비 ② 180~300°F의 온도를 견딜 수 있는 재료 ③ 합리적인 가격. 이 세 가지 요구사항을 모두 충족한 3D프린터는 Formlabs Form 3L이 유일했습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 브라이언 베어(Brian Baer), 카스탈론 제품 엔지니어 (원문 인터뷰)</p>
+          </blockquote>
+          <p>Form 3L은 큰 부품과 배치 출력에 쓰는 대형 SLA(레진) 프린터입니다. 카스탈론은 실제 금형 출력에 <strong>고온용 Rigid 10K Resin</strong>을 사용했습니다. 원문은 Form 3L이 <strong>작고 복잡한 설계로 금형을 가공하기 어려울 때 제대로 제 역할을 한다</strong>고 짚습니다.</p>
+          <table>
+            <thead>
+              <tr><th scope="col">구분</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>요구 조건</td><td>±0.005인치 공차, 180~300°F 내열 재료, 합리적인 가격</td></tr>
+              <tr><td>장비</td><td>Formlabs Form 3L SLA 3D프린터</td></tr>
+              <tr><td>소재</td><td>Rigid 10K Resin(고온 레진)</td></tr>
+              <tr><td>선정 이유</td><td>세 가지 요구사항을 모두 충족한 제품(원문 기준)</td></tr>
+            </tbody>
+          </table>
+
+          <h2 id="use">3D프린팅 금형으로 어떤 부품을 만들었나요?</h2>
+          <p>원문이 구체적으로 소개하는 대표 사례는 두 가지입니다.</p>
+          <p><strong>첫째, 테일 풀러 클램프 몰드입니다.</strong> <strong>0.03125인치(약 0.8mm) 간격으로 24개의 핀을 배열</strong>한 금형으로, 기존 금형 제작 방식으로는 이렇게 복잡하고 섬세한 설계를 만들 수 없었습니다. 원문에 따르면 카스탈론 엔지니어링 팀은 Form 3L로 <strong>2시간 동안 디자인해 약 30달러의 재료 비용으로 반나절 만에</strong> 금형 설계와 출력을 마쳤습니다. 이 경험으로 3D프린팅 기술에 대한 신뢰를 얻고 금형 제작의 범위를 넓힐 수 있었다고 합니다.</p>
+          <p><strong>둘째, 컨베이어 시스템의 충돌 방지 휠입니다.</strong> 판지 포장처럼 부드러운 제품을 컨베이어에서 고정하는 작은 부품으로, 스프링 어셈블리를 대신합니다. 원문은 <strong>바퀴 폭 2인치(약 50.8mm)와 0.125인치(약 3.18mm)의 좁은 간격</strong>으로 금형을 가공하는 것은 거의 불가능하다고 전합니다. 카스탈론은 Form 3L과 <strong>Rigid 10K 고온 레진</strong>으로 <strong>가공 금형 비용의 극히 일부만 들여 25개의 휠을 주조</strong>했습니다.</p>
+          <div class="note-box">원문은 Form 3L 도입 전에는 비용과 시간 면에서 비효율적이라 금형 제작을 진행할 수 없었지만 이제는 가능해졌다고 설명합니다. 전통적인 금형 방식의 어려움에 제한되지 않고 새 부품 제작을 시도할 수 있게 되었고, <strong>수천 달러의 인건비와 자재 비용이 드는 프로세스</strong>를 최적화할 수 있게 되었습니다.</div>
+
+          <h2 id="result">도입 효과는 무엇이고 무엇이 달라졌나요?</h2>
+          <p>카스탈론은 정확성·일관성·우수성으로 신뢰와 명성을 쌓아 온 회사입니다. 그 현장에 3D프린팅 금형이 더해지면서 업무 방식이 달라졌습니다. 원문에 따르면 처음에는 3D프린팅된 금형을 기존 방식에 더하는 것이 쉽지 않았지만, <strong>3D프린팅 기술로 구현할 수 있는 기계적 특성과 공차, 기하학적 자유도</strong>를 입증하면서 이제는 엔지니어 모두가 3D프린터를 적극 활용하게 되었습니다.</p>
+          <ul style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li><strong>빠른 금형 제작</strong> — 24개 핀 배열 금형을 2시간 설계, 약 30달러 재료비로 반나절 만에 출력</li>
+            <li><strong>공차와 내열 확보</strong> — ±0.005인치 공차와 180~300°F 주조 환경을 Rigid 10K 고온 레진으로 대응</li>
+            <li><strong>복잡한 형상 시도</strong> — 금속 가공으로는 불가능했던 작고 복잡한 휠·클램프 금형 제작</li>
+            <li><strong>비용과 일정 절감</strong> — 수천 달러의 인건비·자재 비용이 드는 공정 최적화, 가공 금형 비용의 극히 일부로 주조</li>
+            <li><strong>반복 설계</strong> — 가공 주형 낭비 없이 설계를 바꾸고 기계 공장 병목 없이 테스트·반복</li>
+          </ul>
+          <p>원문 인터뷰에서 베어는 도입 후 달라진 점을 이렇게 정리합니다.</p>
+          <blockquote style="margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"우리는 Form 3L 도입 이후 정말 작고 다양한 디자인의 휠을 만들었습니다. Form 3L이 없으면 불가능한 작업입니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 브라이언 베어(Brian Baer), 카스탈론 제품 엔지니어 (원문 인터뷰)</p>
+          </blockquote>
+          <blockquote style="margin:14px 0 0;padding:18px 20px;border-left:3px solid var(--brand);background:rgba(0,0,0,.03);border-radius:0 10px 10px 0;color:var(--ink-2);font-size:16px;line-height:1.7;">
+            <p style="margin:0;">"±0.005의 허용 오차를 달성하고 새로운 금형을 3D프린팅할 수 있다는 것은 매우 큰 이점입니다. 이전에는 할 수 없었던 일을 해냈고, 그 양은 꾸준히 늘어나고 있습니다."</p>
+            <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted);">— 브라이언 베어(Brian Baer), 카스탈론 제품 엔지니어 (원문 인터뷰)</p>
+          </blockquote>
+          <table>
+            <thead>
+              <tr><th scope="col">항목</th><th scope="col">원문 기준 내용</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>회사</td><td>카스탈론(Kastalon Inc) — 1963년 설립, 미국 일리노이주, 맞춤형 폴리우레탄 제조업체</td></tr>
+              <tr><td>주요 제품</td><td>조립 라인용 컨베이어 롤러, 롤러코스터용 브레이크 패드, 항공기 휠 초크 등 맞춤형 폴리우레탄 부품</td></tr>
+              <tr><td>과제</td><td>엄격한 공차와 장기간 하중 지지 변형. 알루미늄·강철 금형의 가공 비용·리드타임·복잡한 설계 제약</td></tr>
+              <tr><td>장비·소재</td><td>Formlabs Form 3L SLA 3D프린터 + Rigid 10K Resin(고온 레진)</td></tr>
+              <tr><td>대표 사례</td><td>0.03125인치 간격 24개 핀 테일 풀러 클램프 몰드(2시간 설계·약 30달러·반나절), 충돌 방지 휠 금형(폭 2인치·0.125인치 간격, 25개 주조)</td></tr>
+              <tr><td>효과</td><td>수백 개 맞춤형 금형으로 수십만 개 폴리우레탄 부품 생산, 기계적 특성·공차·기하학적 자유도 확보, 공정 최적화</td></tr>
+            </tbody>
+          </table>
+          <p>원문에는 단축률이나 절감률 같은 비율 수치가 제시되어 있지 않습니다. 금형 1건당 설계·재료비와 소요 시간 같은 개별 사례 수치만 있으므로, 실제 효과는 부품 종류와 주조 수량에 맞춰 자사 기준으로 계산해야 합니다.</p>
+
+          <h2 id="criteria">우리 현장에 적용하려면 무엇을 확인해야 하나요?</h2>
+          <p>이 사례는 폴리우레탄 부품을 주조하는 제조업체의 이야기이지만, 판단 기준은 금형·지그·치공구를 직접 만드는 국내 제조 현장에도 그대로 적용됩니다. 금속 가공으로는 만들기 어려운 작고 복잡한 금형이 반복해서 필요한 현장이라면 같은 구조를 검토할 수 있습니다. 상담 전에 다음 다섯 가지를 정리해 두면 구성이 빠르게 좁혀집니다.</p>
+          <ol style="margin-top:14px;padding-left:1.25em;display:grid;gap:8px;font-size:16px;">
+            <li><strong>부품 공차와 치수</strong> — 요구 공차가 ±0.005인치(약 ±0.13mm) 수준인지, 가장 작은 핀·홀·간격의 치수가 얼마인지 적습니다.</li>
+            <li><strong>사용 온도와 하중 조건</strong> — 주조 공정에서 금형이 견뎌야 할 온도(예: 180~300°F, 약 82~149°C)와 반복 사용 횟수를 정리합니다.</li>
+            <li><strong>금형 크기와 배치</strong> — 한 번에 출력할 금형의 최대 크기와 한 배치에 몇 개를 올릴 수 있는지로 장비 크기(Form 4·Form 4L)를 가늠합니다.</li>
+            <li><strong>소재 물성</strong> — Rigid 10K 같은 고온 레진이 필요한지, 내충격·터프 계열이 맞는지 주조할 재료와 함께 확인합니다.</li>
+            <li><strong>수정 횟수와 금형 수량</strong> — 설계를 몇 번 반복할지, 한 달에 금형을 몇 개 만들지 셉니다. 반복이 잦을수록 사내 출력의 이득이 커집니다.</li>
+          </ol>
+          <div class="note-box">이 다섯 가지를 상담 신청서에 간단히 적어 주시면, 같은 용도의 사례를 기준으로 레진(SLA)이나 나일론 파우더(SLS) 구성과 대수를 비교해 드립니다. 검토 중인 부품의 도면·3D 파일이나 현재 금속 금형 견적·리드타임 자료가 있으면 더 정확합니다.</div>
+
+          <div class="article-cta">
+            <h2>작은 핀이 많은 금형, 금속 가공 대신 출력해 보시겠습니까?</h2>
+            <p>부품 공차와 사용 온도, 금형 크기, 주조할 소재, 수정 횟수를 알려 주시면 산업용 레진·파우더 장비 구성과 적용 가능성을 견적과 함께 정리해 드립니다.</p>
+            <a class="btn btn-primary btn-lg" href="../#consult">도입 상담 신청</a>
+          </div>
+
+          <h2 id="faq">자주 묻는 질문</h2>
+          <div class="faq" style="margin-top:18px;">
+            <details>
+              <summary>카스탈론은 3D프린터를 어디에 쓰나요?</summary>
+              <div class="a"><p>폴리우레탄 부품을 주조할 맞춤형 금형을 만들 때 씁니다. 카스탈론은 컨베이어 롤러, 롤러코스터 브레이크 패드, 항공기 휠 초크 등 다양한 폴리우레탄 부품을 생산하며, 원문에 따르면 3D프린팅 도입으로 수백 개의 맞춤형 금형을 설계·제작해 수십만 개의 부품을 생산하는 기업이 되었습니다.</p></div>
+            </details>
+            <details>
+              <summary>왜 알루미늄·강철 대신 3D프린팅 금형을 택했나요?</summary>
+              <div class="a"><p>알루미늄·강철 금형은 가공 비용과 단기 생산·프로토타입 효율을 따져야 하고, 연동 기능이 많거나 핀이 작고 많은 복잡한 설계에서 제약이 컸습니다. 3D프린팅은 금속 주형으로 완성할 수 없는 설계 기능과 형상을 시도하게 하고, 가공 주형 낭비 걱정 없이 설계를 바꾸며, 기계 공장 일정에 묶이지 않고 테스트와 반복을 가능하게 했습니다.</p></div>
+            </details>
+            <details>
+              <summary>Form 3L을 고른 이유는 무엇인가요?</summary>
+              <div class="a"><p>카스탈론이 요구한 세 가지 조건은 ±0.005인치 공차를 처리할 수 있는 장비, 180~300°F(약 82~149°C) 온도를 견디는 재료, 합리적인 가격이었습니다. 원문에 따르면 이 세 조건을 모두 충족한 제품은 Formlabs Form 3L뿐이었고, 실제 금형 출력에는 Rigid 10K 고온 레진을 사용했습니다.</p></div>
+            </details>
+            <details>
+              <summary>3D프린팅 금형으로 만든 대표 부품은 무엇인가요?</summary>
+              <div class="a"><p>0.03125인치 간격으로 24개의 핀을 배열한 테일 풀러 클램프 몰드와 컨베이어 시스템의 충돌 방지 휠 금형입니다. 원문에 따르면 테일 풀러 클램프 몰드는 2시간 동안 디자인해 약 30달러의 재료 비용으로 반나절 만에 설계·출력했고, 바퀴 폭 2인치·0.125인치 간격(약 50.8mm·3.18mm)의 충돌 방지 휠은 Form 3L과 Rigid 10K 고온 레진으로 가공 금형 비용의 극히 일부만 들여 25개를 주조했습니다.</p></div>
+            </details>
+            <details>
+              <summary>3D프린팅 금형 도입으로 실제로 무엇이 달라졌나요?</summary>
+              <div class="a"><p>원문은 처음에는 3D프린팅 금형을 기존 방식에 더하는 것이 쉽지 않았지만, 기계적 특성과 공차, 기하학적 자유도를 입증하면서 엔지니어 모두가 적극 활용하게 되었다고 전합니다. 제품 엔지니어 브라이언 베어는 Form 3L 도입 후 정말 작고 다양한 디자인의 휠을 만들 수 있었고, Form 3L이 없었다면 불가능한 작업이었다고 말했습니다. 수천 달러의 인건비와 자재 비용이 드는 공정도 최적화할 수 있게 되었습니다.</p></div>
+            </details>
+          </div>
+
+          <p class="source-note">이 페이지는 Formlabs 국내 파트너가 공개한 카스탈론(Kastalon Inc)의 Formlabs 도입 사례(엘코퍼레이션 Applications)를 미래교역이 도입 검토 관점에서 새로 구성한 것입니다. 원문: <a href="https://www.lcorporation.co.kr/app_view.asp?idx=99&amp;t_name=BOARD3" target="_blank" rel="nofollow noopener">엘코퍼레이션 Applications — Formlabs X Kastalon Inc</a>. 본문의 내용과 인터뷰 인용은 원문에 공개된 내용을 정리한 것이며, 원문 문장을 그대로 전재하지 않고 재구성했습니다. 사진은 원문에서 가져오지 않았습니다. 본문 상단 이미지는 같은 사례 구성(폴리우레탄 부품 금형과 레진 3D프린팅)을 보여 주기 위한 참고용 연출 이미지로, 실제 카스탈론의 작업실이나 제작물 사진이 아닙니다.</p>
+
+          <nav class="pager" aria-label="사례 이동">
+            <a href="./">← 설치사례 목록</a>
+            <a href="case-10.html">이전 사례: 스카이디오 드론 레진 3D프린팅</a>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M12 2.8 21 7.6v8.8L12 21.2 3 16.4V7.6z"/>
+              <path d="M3 7.6 12 12.4l9-4.8M12 12.4v8.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">3D프린트<span>(미래교역)</span></span>
+        </a>
+        <p>Formlabs SLA·SLS 산업용 3D프린터와 전용 소재, 후처리 장비, 설치·교육, 기술지원을 제공합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>장비</h4>
+        <ul>
+          <li><a href="../#lineup">Form 4 / Form 4B</a></li>
+          <li><a href="../#lineup">Form 4L / Form 4BL</a></li>
+          <li><a href="../#lineup">Fuse 1+ 30W</a></li>
+          <li><a href="../#lineup">Fuse X1</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="../print-service.html">출력서비스</a></li>
+          <li><a href="./">설치사례</a></li>
+          <li><a href="../#fields">도입 분야</a></li>
+          <li><a href="../#process">도입 절차</a></li>
+          <li><a href="../#faq">자주 묻는 질문</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>문의</h4>
+        <ul>
+          <li><a class="footer-mail" href="mailto:info@3d-print.kr">info@3d-print.kr</a></li>
+          <li>상담 신청 폼으로 접수됩니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 3D프린트(미래교역). All rights reserved.</span>
+      <span>본 사이트의 상담은 상담 신청 폼과 이메일로 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
